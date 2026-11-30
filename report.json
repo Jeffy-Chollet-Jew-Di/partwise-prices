@@ -1,14 +1,14 @@
 {
- "updated": "2026-11-29T13:29:59Z",
+ "updated": "2026-11-30T15:40:04Z",
  "stores": {
   "coolblue-de": {
-   "feed_rows": 14416,
-   "pc_rows": 724,
+   "feed_rows": 14152,
+   "pc_rows": 718,
    "matched": 118
   },
   "caseking": {
-   "feed_rows": 8739,
-   "pc_rows": 3346,
+   "feed_rows": 8735,
+   "pc_rows": 3352,
    "matched": 166
   },
   "conrad-be": {
@@ -22,7 +22,7 @@
    "coolblue-de",
    "cor-frame-4500x-rsr-argb",
    "CORSAIR FRAME 4500X RS-R ARGB Weiß",
-   189.9
+   184.9
   ]
  ],
  "not_on_site": {
@@ -35,12 +35,12 @@
    [
     "case",
     "NZXT H7 Flow - Weiß",
-    79.9
+    79.99
    ],
    [
     "case",
     "be quiet! LIGHT BASE 600 LX Schwarz",
-    137.9
+    137.99
    ],
    [
     "case",
@@ -50,17 +50,17 @@
    [
     "cooler",
     "ASUS PRIME LC 240 ARGB",
-    83.9
+    84.9
    ],
    [
     "cooler",
     "NZXT Kraken Plus 360 V2 - RGB - White",
-    186.9
+    187.95
    ],
    [
     "cooler",
     "Noctua NH-D15 Chromax Schwarz",
-    110.9
+    111.9
    ],
    [
     "cooler",
@@ -75,7 +75,7 @@
    [
     "cooler",
     "be quiet! SILENT LOOP 3 360 mm",
-    134.9
+    136.9
    ],
    [
     "fans",
@@ -85,27 +85,27 @@
    [
     "fans",
     "NZXT F140X RGB - Weiß",
-    31.99
+    45.9
    ],
    [
     "fans",
     "Noctua NF-A14x25 G2 Sx2-PP PWM - Dual Fan Kit",
-    76.95
+    81.9
    ],
    [
     "gpu",
     "INNO3D GeForce RTX 5080 X3 16GB + Corsair RM850x",
-    2264.0
+    2293.0
    ],
    [
     "keyboard",
     "Apple Magic Keyboard mit Ziffernblock und Touch ID (2024) QWERTZ",
-    172.95
+    167.95
    ],
    [
     "keyboard",
     "Apple Magic Keyboard mit Ziffernblock und Touch ID (2024) Schwarz QWERTZ",
-    191.95
+    186.95
    ],
    [
     "keyboard",
@@ -145,7 +145,7 @@
    [
     "keyboard",
     "Corsair K70 CORE RGB Mechanische Gaming Tastatur QWERTZ",
-    99.99
+    89.9
    ],
    [
     "keyboard",
@@ -179,8 +179,18 @@
    ],
    [
     "keyboard",
+    "Logitech G Pro X TKL Rapid Gaming-Tastatur Schwarz QWERTZ",
+    114.9
+   ],
+   [
+    "keyboard",
     "Logitech G Pro X TKL Rapid Gaming-Tastatur Weiß QWERTZ",
     130.9
+   ],
+   [
+    "keyboard",
+    "Logitech G213 Prodigy Gaming-Tastatur Qwertz",
+    41.9
    ],
    [
     "keyboard",
@@ -190,7 +200,7 @@
    [
     "keyboard",
     "Logitech G316 X 75 Gaming-Tastatur Weiß Qwertz",
-    83.9
+    80.9
    ],
    [
     "keyboard",
@@ -209,8 +219,8 @@
    ],
    [
     "keyboard",
-    "Logitech G515 TKL Lightspeed Gaming-Tastatur QWERTZ Weiß",
-    85.9
+    "Logitech G915 X Lightspeed Gaming-Tastatur QWERTZ Schwarz",
+    137.9
    ],
    [
     "keyboard",
@@ -251,11 +261,6 @@
     "keyboard",
     "Logitech Pebble Keyboard 2 - K380s Grafit Qwertz",
     30.9
-   ],
-   [
-    "keyboard",
-    "Logitech Signature Slim K950 Kabellose Tastatur QWERTZ Schwarz",
-    55.9
    ],
    [
     "keyboard",
@@ -309,6 +314,11 @@
    ],
    [
     "monitor",
+    "2x Dell U2422H",
+    454.9
+   ],
+   [
+    "monitor",
     "AOC 24B36X",
     79.99
    ],
@@ -355,7 +365,7 @@
    [
     "monitor",
     "AOC AGON B3 Q27B36X",
-    129.9
+    128.9
    ],
    [
     "monitor",
@@ -370,22 +380,17 @@
    [
     "monitor",
     "AOC AGON G4 24G4ZR",
-    121.9
+    120.9
    ],
    [
     "monitor",
     "AOC AGON G4 27G4ZRE",
-    117.9
+    116.99
    ],
    [
     "monitor",
     "AOC AGON G4 C32G42ZE Curved",
     168.9
-   ],
-   [
-    "monitor",
-    "AOC AGON G4 Q27G4SRU",
-    212.9
    ],
    [
     "monitor",
@@ -400,7 +405,7 @@
    [
     "monitor",
     "AOC AGON PRO AGP277QKDC WOLED",
-    749.99
+    749.0
    ],
    [
     "monitor",
@@ -416,11 +421,6 @@
     "monitor",
     "AOC C27G4Z2 Curved",
     148.99
-   ],
-   [
-    "monitor",
-    "AOC CQ32G4VE",
-    204.9
    ],
    [
     "monitor",
@@ -470,7 +470,7 @@
    [
     "monitor",
     "AOC G4 CQ27G4Z2 Curved",
-    176.9
+    175.95
    ],
    [
     "monitor",
@@ -485,32 +485,27 @@
    [
     "monitor",
     "AOC OLED Q27G4ZDR",
-    319.0
-   ],
-   [
-    "monitor",
-    "AOC Q24G4RE",
-    129.0
+    388.9
    ],
    [
     "monitor",
     "AOC Q25G4SR",
-    212.9
+    211.9
    ],
    [
     "monitor",
     "AOC Q27B3CF2",
-    170.9
+    169.9
    ],
    [
     "monitor",
     "AOC Q27B3CF2 Doppelpack",
-    336.9
+    334.9
    ],
    [
     "monitor",
     "AOC Q27G3XMN/BK",
-    270.95
+    270.9
    ],
    [
     "monitor",
@@ -521,11 +516,6 @@
     "monitor",
     "AOC Q27G4SDR QD-OLED",
     429.0
-   ],
-   [
-    "monitor",
-    "AOC Q27G4XF",
-    152.0
    ],
    [
     "monitor",
@@ -545,7 +535,7 @@
    [
     "monitor",
     "AOC U32U3CV",
-    494.9
+    503.9
    ],
    [
     "monitor",
@@ -555,7 +545,7 @@
    [
     "monitor",
     "ASUS EyeCare VA279HG",
-    117.9
+    116.9
    ],
    [
     "monitor",
@@ -575,7 +565,7 @@
    [
     "monitor",
     "ASUS ProArt PA278QGV",
-    236.9
+    252.95
    ],
    [
     "monitor",
@@ -585,7 +575,7 @@
    [
     "monitor",
     "ASUS ProArt PA27JCV",
-    629.0
+    649.0
    ],
    [
     "monitor",
@@ -610,12 +600,12 @@
    [
     "monitor",
     "ASUS ROG Strix OLED XG32UCWG",
-    739.9
+    738.9
    ],
    [
     "monitor",
     "ASUS ROG Strix XG27ACDMS OLED",
-    506.99
+    506.9
    ],
    [
     "monitor",
@@ -630,12 +620,12 @@
    [
     "monitor",
     "ASUS ROG Strix XG27ACSR",
-    248.95
+    248.9
    ],
    [
     "monitor",
     "ASUS ROG Strix XG27ACSR-W",
-    258.9
+    257.9
    ],
    [
     "monitor",
@@ -650,7 +640,7 @@
    [
     "monitor",
     "ASUS ROG Strix XG27AQWMG WOLED",
-    469.0
+    529.0
    ],
    [
     "monitor",
@@ -660,7 +650,7 @@
    [
     "monitor",
     "ASUS ROG Strix XG27UCGR",
-    396.95
+    396.9
    ],
    [
     "monitor",
@@ -675,7 +665,7 @@
    [
     "monitor",
     "ASUS ROG Strix XG32UCWMG OLED",
-    801.9
+    800.9
    ],
    [
     "monitor",
@@ -689,13 +679,18 @@
    ],
    [
     "monitor",
+    "ASUS ROG Swift OLED PG27UCDM",
+    808.9
+   ],
+   [
+    "monitor",
     "ASUS ROG Swift PG27AQWP-W OLED",
     1035.0
    ],
    [
     "monitor",
     "ASUS ROG Swift PG27UCWM OLED",
-    1089.0
+    1149.0
    ],
    [
     "monitor",
@@ -710,12 +705,12 @@
    [
     "monitor",
     "ASUS ROG Swift PG34WCDN QD-OLED Curved",
-    1221.0
+    1220.0
    ],
    [
     "monitor",
     "ASUS ROG Swift PG39WCDM OLED Curved",
-    937.9
+    936.9
    ],
    [
     "monitor",
@@ -730,7 +725,7 @@
    [
     "monitor",
     "ASUS TUF Gaming VG279QM5LA",
-    119.0
+    209.0
    ],
    [
     "monitor",
@@ -760,17 +755,12 @@
    [
     "monitor",
     "ASUS TUF Gaming VG27WQ3B",
-    149.0
+    189.0
    ],
    [
     "monitor",
     "ASUS TUF Gaming VG32WQ3B",
-    200.9
-   ],
-   [
-    "monitor",
-    "ASUS TUF Gaming VG34VQL3A",
-    290.9
+    199.9
    ],
    [
     "monitor",
@@ -820,17 +810,12 @@
    [
     "monitor",
     "Acer Nitro XV240YW3bmiiprx",
-    128.9
+    127.9
    ],
    [
     "monitor",
     "Acer PD163Qbmiuux",
     248.99
-   ],
-   [
-    "monitor",
-    "Acer PD243YEbmiuux",
-    329.0
    ],
    [
     "monitor",
@@ -870,7 +855,7 @@
    [
     "monitor",
     "Apple Studio Display XDR Nanotextur (2026) mit VESA Montage",
-    3257.0
+    3256.0
    ],
    [
     "monitor",
@@ -880,7 +865,7 @@
    [
     "monitor",
     "BlueBuilt 24 Zoll Full HD Monitor Doppelpack",
-    186.9
+    185.9
    ],
    [
     "monitor",
@@ -890,7 +875,7 @@
    [
     "monitor",
     "BlueBuilt 24 Zoll Full-HD-Monitor",
-    97.9
+    96.99
    ],
    [
     "monitor",
@@ -915,17 +900,27 @@
    [
     "monitor",
     "Dell P2425H",
-    146.9
+    146.95
    ],
    [
     "monitor",
     "Dell Pro P P2426HE",
-    220.9
+    221.9
+   ],
+   [
+    "monitor",
+    "Dell Pro Plus P3425WE Curved",
+    414.9
+   ],
+   [
+    "monitor",
+    "Dell U2422H",
+    230.9
    ],
    [
     "monitor",
     "Dell U2725QE",
-    607.9
+    606.99
    ],
    [
     "monitor",
@@ -990,7 +985,7 @@
    [
     "monitor",
     "HP Series 5 Pro 524pn",
-    173.95
+    174.9
    ],
    [
     "monitor",
@@ -1006,16 +1001,6 @@
     "monitor",
     "HP Series 7 Pro 724pn",
     230.0
-   ],
-   [
-    "monitor",
-    "HP Series 7 Pro 724pn + HP Series 7 Pro 724pu",
-    484.0
-   ],
-   [
-    "monitor",
-    "HP Series 7 Pro 724pu",
-    260.9
    ],
    [
     "monitor",
@@ -1104,16 +1089,6 @@
    ],
    [
     "monitor",
-    "LG UltraGear 27G64NA",
-    259.0
-   ],
-   [
-    "monitor",
-    "LG UltraGear 27GX790B WOLED",
-    618.9
-   ],
-   [
-    "monitor",
     "LG UltraGear 32GX870B-B OLED",
     999.0
    ],
@@ -1130,7 +1105,7 @@
    [
     "monitor",
     "LG UltraGear OLED 39GX900A-B",
-    881.99
+    882.9
    ],
    [
     "monitor",
@@ -1200,7 +1175,7 @@
    [
     "monitor",
     "Lenovo Legion 24-10",
-    98.95
+    119.0
    ],
    [
     "monitor",
@@ -1260,17 +1235,22 @@
    [
     "monitor",
     "MSI MAG 245F X24",
-    120.9
+    119.99
    ],
    [
     "monitor",
     "MSI MAG 271QP X28 QD-OLED",
-    416.95
+    464.9
    ],
    [
     "monitor",
     "MSI MAG 272F X24",
     149.0
+   ],
+   [
+    "monitor",
+    "MSI MAG 272QP X24 QD-OLED",
+    376.9
    ],
    [
     "monitor",
@@ -1284,23 +1264,18 @@
    ],
    [
     "monitor",
-    "MSI MAG 272QPWDE QD-OLED X28",
-    399.0
-   ],
-   [
-    "monitor",
     "MSI MAG 272UPDE E16 QD-OLED",
     649.0
    ],
    [
     "monitor",
     "MSI MAG 274CF X24 Curved",
-    127.9
+    125.95
    ],
    [
     "monitor",
     "MSI MAG 274CQFDE",
-    205.9
+    204.9
    ],
    [
     "monitor",
@@ -1390,12 +1365,7 @@
    [
     "monitor",
     "MSI MPG 272URXDE QD-OLED",
-    825.95
-   ],
-   [
-    "monitor",
-    "MSI MPG 274URDFWDE E16M",
-    399.0
+    825.9
    ],
    [
     "monitor",
@@ -1465,7 +1435,7 @@
    [
     "monitor",
     "MSI PRO MP275QPDGDE",
-    396.9
+    397.9
    ],
    [
     "monitor",
@@ -1515,7 +1485,7 @@
    [
     "monitor",
     "Philips 24E2N1110/00",
-    73.0
+    73.9
    ],
    [
     "monitor",
@@ -1565,22 +1535,22 @@
    [
     "monitor",
     "Philips 27E1N1600AE/00",
-    175.95
+    176.9
    ],
    [
     "monitor",
     "Philips 27E1N1600AE/00 + BlueBuilt Monitorhalterung Gasfeder für 1 Monitor",
-    214.95
+    215.9
    ],
    [
     "monitor",
     "Philips 27E1N1600AE/00 Doppelpack + BlueBuilt Monitorhalterung Mechanische Feder für 2 Mon",
-    424.0
+    425.9
    ],
    [
     "monitor",
     "Philips 27E1N1800A/00",
-    145.95
+    151.9
    ],
    [
     "monitor",
@@ -1600,7 +1570,7 @@
    [
     "monitor",
     "Philips 27E2N1100L/00",
-    82.9
+    91.9
    ],
    [
     "monitor",
@@ -1616,11 +1586,6 @@
     "monitor",
     "Philips 27E2N1500L/00 Duo Pack + BlueBuilt Monitorhalterung für 2 Monitore",
     249.9
-   ],
-   [
-    "monitor",
-    "Philips 27E2N2500/00",
-    119.0
    ],
    [
     "monitor",
@@ -1640,7 +1605,7 @@
    [
     "monitor",
     "Philips 325E1C",
-    175.95
+    176.9
    ],
    [
     "monitor",
@@ -1665,7 +1630,7 @@
    [
     "monitor",
     "Philips 34M2C6500/00",
-    522.95
+    523.9
    ],
    [
     "monitor",
@@ -1710,17 +1675,17 @@
    [
     "monitor",
     "Philips E3 27E3U7903/00",
-    839.9
+    798.9
    ],
    [
     "monitor",
     "Philips EVNIA 24M2N3201P/00",
-    120.9
+    121.9
    ],
    [
     "monitor",
     "Philips EVNIA 27M2N3501PA/00",
-    184.95
+    185.9
    ],
    [
     "monitor",
@@ -1750,7 +1715,7 @@
    [
     "monitor",
     "Philips Evnia 27M2N5901A/00",
-    304.9
+    317.9
    ],
    [
     "monitor",
@@ -1760,7 +1725,7 @@
    [
     "monitor",
     "Philips Evnia 32M2C5501",
-    210.9
+    210.95
    ],
    [
     "monitor",
@@ -1805,7 +1770,7 @@
    [
     "monitor",
     "Samsung G7 G73SH LS32HG732SUXEN OLED",
-    669.0
+    679.0
    ],
    [
     "monitor",
@@ -1816,6 +1781,11 @@
     "monitor",
     "Samsung G8 G80SH LS27HG802SUXEN OLED",
     699.0
+   ],
+   [
+    "monitor",
+    "Samsung G8 G80SH LS32HG802SUXEN OLED",
+    839.0
    ],
    [
     "monitor",
@@ -1834,23 +1804,13 @@
    ],
    [
     "monitor",
-    "Samsung Odyssey G6 G60F LS27FG602EUXEN",
-    217.9
-   ],
-   [
-    "monitor",
     "Samsung Odyssey G6 G61SD LS27DG612SUXEN OLED",
     569.0
    ],
    [
     "monitor",
-    "Samsung Odyssey G60SF LS27FG602SUXEN QD-OLED",
-    509.0
-   ],
-   [
-    "monitor",
     "Samsung Odyssey G7 G70F LS27FG702EUXEN",
-    284.99
+    285.9
    ],
    [
     "monitor",
@@ -1860,7 +1820,7 @@
    [
     "monitor",
     "Samsung Odyssey G8 G80HF LS27HG806EFXEN",
-    536.9
+    559.0
    ],
    [
     "monitor",
@@ -1870,12 +1830,12 @@
    [
     "monitor",
     "Samsung Odyssey G8 G81SF LS32FG812SUXEN QD-OLED",
-    923.99
+    924.9
    ],
    [
     "monitor",
     "Samsung Odyssey G8 G85SD LS34DG850SUXEN OLED Curved",
-    635.99
+    636.9
    ],
    [
     "monitor",
@@ -1910,7 +1870,7 @@
    [
     "monitor",
     "Samsung Smart Monitor M7 M70F LS32FM702UUXEN",
-    280.9
+    280.95
    ],
    [
     "monitor",
@@ -1920,7 +1880,7 @@
    [
     "monitor",
     "Samsung Smart Monitor M8 M80F LS32FM801UUXEN",
-    438.95
+    438.99
    ],
    [
     "monitor",
@@ -1945,7 +1905,7 @@
    [
     "monitor",
     "Samsung ViewFinity S70D",
-    198.9
+    198.95
    ],
    [
     "monitor",
@@ -2145,7 +2105,7 @@
    [
     "monitor",
     "iiyama ProLite XB2797QSNP-B1",
-    231.95
+    230.9
    ],
    [
     "monitor",
@@ -2155,7 +2115,7 @@
    [
     "monitor",
     "iiyama ProLite XB3270QSU-B1",
-    248.9
+    239.0
    ],
    [
     "monitor",
@@ -2165,7 +2125,7 @@
    [
     "monitor",
     "iiyama ProLite XUB2492QSU-B1",
-    166.99
+    165.9
    ],
    [
     "monitor",
@@ -2180,7 +2140,7 @@
    [
     "mouse",
     "3Dconnexion SpaceMouse Enterprise",
-    415.9
+    416.9
    ],
    [
     "mouse",
@@ -2190,37 +2150,37 @@
    [
     "mouse",
     "Apple Magic Mouse (2024)",
-    80.99
+    77.99
    ],
    [
     "mouse",
     "Apple Magic Mouse (2024) Schwarz",
-    106.99
+    103.99
    ],
    [
     "mouse",
     "Apple Magic Trackpad (2024)",
-    121.99
+    118.99
    ],
    [
     "mouse",
     "Apple Magic Trackpad (2024) Schwarz",
-    145.95
+    142.95
    ],
    [
     "mouse",
     "BlueBuilt Filum Kabelgebundene Maus",
-    10.99
+    14.99
    ],
    [
     "mouse",
     "BlueBuilt Imperium Kabelgebundene Ergonomische Maus",
-    30.99
+    34.99
    ],
    [
     "mouse",
     "BlueBuilt Imperium Kabellose Ergonomische Bluetooth Maus Zubehörset",
-    80.99
+    78.99
    ],
    [
     "mouse",
@@ -2235,7 +2195,7 @@
    [
     "mouse",
     "BlueBuilt Maximus Kabellose Ergonomische Bluetooth-Maus + BlueBuilt Mauspad M 20 x 24 cm",
-    58.99
+    56.99
    ],
    [
     "mouse",
@@ -2255,12 +2215,12 @@
    [
     "mouse",
     "BlueBuilt Nexum Silent Click Kabellose Maus + BlueBuilt Mauspad M 20 x 24 cm",
-    38.99
+    36.99
    ],
    [
     "mouse",
     "BlueBuilt Nexum Silent Click Kabellose Maus Zubehörset",
-    54.99
+    52.99
    ],
    [
     "mouse",
@@ -2275,17 +2235,17 @@
    [
     "mouse",
     "BlueBuilt Summus Pro Vertikale Ergonomische Bluetooth-Maus",
-    46.99
+    50.99
    ],
    [
     "mouse",
     "BlueBuilt Tradendum Kabellose Bluetooth-Maus",
-    25.99
+    29.99
    ],
    [
     "mouse",
     "BlueBuilt Tradendum Kabellose Bluetooth-Maus + BlueBuilt Mauspad M 20 x 24 cm",
-    44.99
+    46.99
    ],
    [
     "mouse",
@@ -2315,7 +2275,7 @@
    [
     "mouse",
     "Corsair Scimitar Elite RGB",
-    78.9
+    78.99
    ],
    [
     "mouse",
@@ -2340,7 +2300,7 @@
    [
     "mouse",
     "HP 400 Leise Kabellose Maus Blau",
-    29.9
+    39.99
    ],
    [
     "mouse",
@@ -2534,6 +2494,11 @@
    ],
    [
     "mouse",
+    "Logitech G305 X Superlight Kabellose Gaming-Maus Weiß",
+    62.9
+   ],
+   [
+    "mouse",
     "Logitech G309 Lightspeed Kabellose Gaming-Maus Schwarz",
     61.9
    ],
@@ -2629,11 +2594,6 @@
    ],
    [
     "mouse",
-    "Logitech MX Anywhere 3S Kompakt Rosa",
-    86.9
-   ],
-   [
-    "mouse",
     "Logitech MX Anywhere 3S für Mac Grau",
     74.9
    ],
@@ -2660,6 +2620,11 @@
    [
     "mouse",
     "Logitech MX Master 4 Pale Grey",
+    94.0
+   ],
+   [
+    "mouse",
+    "Logitech MX Master 4 für Mac Silber",
     94.0
    ],
    [
@@ -2701,6 +2666,11 @@
     "mouse",
     "Logitech Signature Comfort Plus M850 L Kabellose Maus Off-White",
     48.9
+   ],
+   [
+    "mouse",
+    "Logitech Signature M550 L Kabellose Maus Schwarz",
+    39.99
    ],
    [
     "mouse",
@@ -2750,7 +2720,7 @@
    [
     "mouse",
     "Razer DeathAdder V4 Pro Gaming-Maus",
-    122.95
+    122.99
    ],
    [
     "mouse",
@@ -2810,7 +2780,7 @@
    [
     "mouse",
     "SteelSeries Aerox 5 Schwarz",
-    72.9
+    72.95
    ],
    [
     "mouse",
@@ -2820,7 +2790,7 @@
    [
     "mouse",
     "SteelSeries Rival 3 Gen 2 Gaming-Maus Schwarz",
-    38.95
+    39.9
    ],
    [
     "mouse",
@@ -2890,7 +2860,7 @@
    [
     "mouse",
     "Turtle Beach Kone II Wired Gaming-Maus Schwarz",
-    59.0
+    59.9
    ],
    [
     "mouse",
@@ -2920,27 +2890,27 @@
    [
     "psu",
     "be quiet! PURE POWER 13 M 1.000 W",
-    144.9
+    145.9
    ],
    [
     "psu",
     "be quiet! Power Zone 2 1.000 W",
-    159.9
+    160.9
    ],
    [
     "psu",
     "be quiet! Power Zone 2 1200 W ATX 3.1",
-    163.9
+    164.99
    ],
    [
     "psu",
     "be quiet! Power Zone 2 750 W",
-    121.95
+    123.9
    ],
    [
     "psu",
     "be quiet! Power Zone 2 850 W",
-    140.9
+    142.9
    ],
    [
     "ram",
@@ -2950,7 +2920,7 @@
    [
     "ssd",
     "Crucial P310 1TB NVMe SSD",
-    195.9
+    202.9
    ],
    [
     "ssd",
@@ -4087,7 +4057,7 @@
    [
     "case",
     "Jonsbo D32 PRO Black PC-Gehäuse, Mini-Gehäuse, mATX, Tempered Glass - schwarz",
-    49.9
+    69.9
    ],
    [
     "case",
@@ -4163,11 +4133,6 @@
     "case",
     "Jonsbo MOD3 Big-Tower Showcase, Tempered Glass - weiß",
     259.9
-   ],
-   [
-    "case",
-    "Jonsbo MOD5 Big-Tower Showcase, Tempered Glass - schwarz",
-    349.9
    ],
    [
     "case",
@@ -4686,6 +4651,11 @@
    ],
    [
     "case",
+    "Lian Li SUP-01 Midi-Tower - schwarz",
+    29.9
+   ],
+   [
+    "case",
     "Lian Li VECTOR V100 MINI PC-Gehäuse, Micro-ATX, Tempered Glass - schwarz",
     64.9
    ],
@@ -4963,6 +4933,11 @@
     "case",
     "Phanteks EX5 PLUS PC-Gehäuse, Midi-Tower, ATX, 360-mm-AiO - schwarz",
     159.9
+   ],
+   [
+    "case",
+    "Phanteks Eclipse G370A PC-Gehäuse, Midi-Tower, SSI-EEB, RGB, Tempered Glass - inklusive 3x",
+    49.9
    ],
    [
     "case",
@@ -8181,11 +8156,6 @@
    ],
    [
     "fans",
-    "Corsair iCUE LINK RX120 MAX Series, PWM Lüfter, 3er Pack - 120mm, schwarz",
-    49.9
-   ],
-   [
-    "fans",
     "Corsair iCUE LINK RX120 RGB Series, PWM Lüfter - 120mm, weiß",
     34.9
    ],
@@ -8691,6 +8661,11 @@
    ],
    [
     "fans",
+    "Kolink Umbra X 120mm ARGB High Performance PWM Fan Triple Pack - Black",
+    9.9
+   ],
+   [
+    "fans",
     "Lamptron Icecloud+ ARGB 120 Triple PWM Lüfter Kit - transparent",
     11.9
    ],
@@ -8816,13 +8791,8 @@
    ],
    [
     "fans",
-    "Lian Li UNI FAN SL Wireless ARGB PWM Lüfter - Reverse Blade, 120 mm, weiß",
-    9.9
-   ],
-   [
-    "fans",
     "Lian Li UNI FAN SL Wireless ARGB PWM Lüfter, 3er-Pack inkl. Controller - 120 mm, schwarz",
-    29.9
+    39.9
    ],
    [
     "fans",
@@ -8838,11 +8808,6 @@
     "fans",
     "Lian Li UNI FAN SL Wireless LCD Lüfter, ARGB, PWM - 120 mm, schwarz",
     27.9
-   ],
-   [
-    "fans",
-    "Lian Li UNI FAN SL Wireless LCD Lüfter, ARGB, PWM, 3er-Pack inkl. Controller - 120 mm, sch",
-    59.9
    ],
    [
     "fans",
@@ -9056,6 +9021,16 @@
    ],
    [
     "fans",
+    "Lian Li UNI FAN SL-INF Wireless Lüfter, ARGB, PWM - Reverse Blade, 120mm, schwarz",
+    22.9
+   ],
+   [
+    "fans",
+    "Lian Li UNI FAN SL-INF Wireless Lüfter, ARGB, PWM - Reverse Blade, 140mm, schwarz",
+    24.9
+   ],
+   [
+    "fans",
     "Lian Li UNI FAN SL-INF Wireless Lüfter, ARGB, PWM - Reverse Blade, 140mm, weiß",
     24.9
    ],
@@ -9178,11 +9153,6 @@
     "fans",
     "Lian Li UNI FAN TL Wireless Lüfter, ARGB, PWM - Reverse Blade, 120mm, schwarz",
     24.9
-   ],
-   [
-    "fans",
-    "Lian Li UNI FAN TL Wireless Lüfter, ARGB, PWM - Reverse Blade, 140mm, schwarz",
-    34.9
    ],
    [
     "fans",
@@ -9708,6 +9678,11 @@
     "fans",
     "Noiseblocker BlackSilent Fan XM-2 - 40mm",
     5.9
+   ],
+   [
+    "fans",
+    "Noiseblocker BlackSilent Fan XR-2 - 60mm",
+    6.9
    ],
    [
     "fans",
@@ -11041,6 +11016,11 @@
    ],
    [
     "keyboard",
+    "Ducky ProjectD x Fallout Tinker 75 - MX2A-Speed-Silver (DE)",
+    19.9
+   ],
+   [
+    "keyboard",
     "Ducky Tinker 65 Barebone Gaming-Tastatur, RGB - schwarz (ANSI)",
     9.9
    ],
@@ -11093,11 +11073,6 @@
     "keyboard",
     "Glorious Fox HE Standard Switches, Hall-Effekt, linear, MX-Stem, 45g - lubed, 36 Stück",
     2.9
-   ],
-   [
-    "keyboard",
-    "Glorious Fox Heavy Switches, mechanisch, 5-Pin, linear, MX-Stem, 55g - lubed, 110 Stück",
-    3.9
    ],
    [
     "keyboard",
@@ -11246,11 +11221,6 @@
    ],
    [
     "keyboard",
-    "Glorious GPBT Keycaps - 115 PBT Tastenkappen, ISO, ES-Layout, Rain Forest",
-    8.9
-   ],
-   [
-    "keyboard",
     "Glorious GPBT Keycaps - Pink Grapefruit - Forge",
     4.9
    ],
@@ -11283,11 +11253,6 @@
     "keyboard",
     "Glorious Lynx Standard Switches, mechanisch, 5-Pin, linear, MX-Stem, 40g - lubed, 36 Stück",
     4.9
-   ],
-   [
-    "keyboard",
-    "Glorious Lynx Switches - 36 Stück",
-    2.9
    ],
    [
     "keyboard",
@@ -11328,11 +11293,6 @@
     "keyboard",
     "Glorious Polychroma V2 Keycaps, ANSI Layout (US), Polycarbonat, UV-Druck - Transparent",
     7.9
-   ],
-   [
-    "keyboard",
-    "Glorious Raptor HE Standard Switch, Hall-Effekt, clicky, MX-Stem, 55g - lubed, 36 Stück",
-    6.9
    ],
    [
     "keyboard",
@@ -11518,6 +11478,11 @@
     "mobo",
     "ASROCK B860M-X Mainboard, Sockel 1851, Intel B860, mATX, DDR5",
     116.2
+   ],
+   [
+    "mobo",
+    "ASRock A520M-HVS, AMD A520 Mainboard - Sockel AM4",
+    46.36
    ],
    [
     "mobo",
@@ -11803,6 +11768,11 @@
     "mobo",
     "ASUS Prime B650M-A, AMD B650 Mainboard - Sockel AM5, DDR5",
     139.9
+   ],
+   [
+    "mobo",
+    "ASUS Prime B650M-K, AMD B650 Mainboard, Sockel AM5, DDR5",
+    118.0
    ],
    [
     "mobo",
@@ -13687,52 +13657,47 @@
    [
     "mouse",
     "ATK A9 Mini+ Gaming-Maus, kabellos, PAW3955, 8K Hz - schwarz",
-    69.9
+    86.9
    ],
    [
     "mouse",
     "ATK A9 Mini+ Gaming-Maus, kabellos, PAW3955, 8K Hz - weiß",
-    69.9
+    86.9
    ],
    [
     "mouse",
     "ATK Blazing Sky F1 V3 Ultimate+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8K Hz -",
-    69.9
-   ],
-   [
-    "mouse",
-    "ATK Blazing Sky F1 V3 Ultimate+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8K Hz -",
-    69.9
-   ],
-   [
-    "mouse",
-    "ATK Blazing Sky GHOST Extreme+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8.000Hz ",
-    114.9
-   ],
-   [
-    "mouse",
-    "ATK Blazing Sky GHOST Ultimate+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8.000Hz",
     89.9
    ],
    [
     "mouse",
-    "ATK Blazing Sky Ghost EXTREME kabellose Gaming-Maus, 8.000Hz - silber",
-    79.9
+    "ATK Blazing Sky F1 V3 Ultimate+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8K Hz -",
+    89.9
+   ],
+   [
+    "mouse",
+    "ATK Blazing Sky GHOST Extreme+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8.000Hz ",
+    127.9
+   ],
+   [
+    "mouse",
+    "ATK Blazing Sky GHOST Ultimate+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8.000Hz",
+    104.9
    ],
    [
     "mouse",
     "ATK Dragonfly A9 Air+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8.000Hz - schwarz",
-    69.9
+    89.9
    ],
    [
     "mouse",
     "ATK Dragonfly A9 Air+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8.000Hz - weiß",
-    69.9
+    89.9
    ],
    [
     "mouse",
     "ATK Dragonfly A9 Plus 2.0 Gaming-Maus, kabellos, PAW3950, 26K DPI - schwarz",
-    39.9
+    46.9
    ],
    [
     "mouse",
@@ -13742,22 +13707,22 @@
    [
     "mouse",
     "ATK VXE Dragonfly R1 PRO MAX Dual-Mode Maus, PAW3950, kabellos - schwarz",
-    49.9
+    64.9
    ],
    [
     "mouse",
     "ATK VXE Dragonfly R1 PRO MAX kabellose Gaming-Maus, PAW3395, 26.000 DPI, 4.000Hz - weiß",
-    49.9
+    64.9
    ],
    [
     "mouse",
     "ATK VXE Dragonfly R1 PRO kabellose Gaming-Maus, PAW3950, 30.000 DPI, 4.000Hz - schwarz",
-    44.9
+    59.9
    ],
    [
     "mouse",
     "ATK VXE Dragonfly R1 PRO kabellose Gaming-Maus, PAW3950, 30.000 DPI, 4.000Hz - weiß",
-    44.9
+    59.9
    ],
    [
     "mouse",
@@ -13931,6 +13896,11 @@
    ],
    [
     "mouse",
+    "Endgame Gear XM1 RGB Gaming Maus - Dark Frost",
+    10.9
+   ],
+   [
+    "mouse",
     "Endgame Gear XM1 RGB Maus Skates, 99,5% PTFE - weiß, Single Set",
     1.9
    ],
@@ -14043,6 +14013,11 @@
     "mouse",
     "Glorious Series 2 PRO Wireless Gaming Maus - schwarz",
     19.9
+   ],
+   [
+    "mouse",
+    "Lamzu Maya X Gaming Maus, 8.000Hz - Charcoal Black",
+    109.9
    ],
    [
     "mouse",
@@ -14223,6 +14198,21 @@
     "mouse",
     "Razer Viper V4 Pro Wireless Esports Gaming Maus - weiß",
     155.99
+   ],
+   [
+    "mouse",
+    "Scyrox V6 Gaming Maus, 8K, wireless - blau",
+    74.9
+   ],
+   [
+    "mouse",
+    "Scyrox V6 Gaming Maus, 8K, wireless - weiß",
+    74.9
+   ],
+   [
+    "mouse",
+    "Scyrox V6 kabellose Gaming-Maus, 8.000 Hz, 8K Dongle - Kailh Optical Switches, blau",
+    74.9
    ],
    [
     "mouse",
@@ -14861,8 +14851,18 @@
    ],
    [
     "psu",
+    "Lian Li RS Series 80 PLUS Gold Netzteil, ATX 3.1, modular - 1.000 Watt, schwarz",
+    94.9
+   ],
+   [
+    "psu",
     "Lian Li RS Series 80 PLUS Gold Netzteil, ATX 3.1, modular - 1.000 Watt, weiß",
     96.9
+   ],
+   [
+    "psu",
+    "Lian Li RS Series 80 PLUS Gold Netzteil, ATX 3.1, modular - 1.200 Watt, mit RS Hub, weiß",
+    111.9
    ],
    [
     "psu",
@@ -15422,7 +15422,7 @@
    [
     "psu",
     "be quiet! Dark Power 14 80 PLUS Titanium Netzteil, ATX 3.1, PCIe 5.1 - 1.000 Watt",
-    229.9
+    234.9
    ],
    [
     "psu",
