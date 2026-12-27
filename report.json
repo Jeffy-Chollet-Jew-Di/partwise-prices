@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-26T11:04:08Z",
+ "updated": "2026-12-27T11:14:31Z",
  "stores": {
   "coolblue-de": {
-   "feed_rows": 14756,
-   "pc_rows": 615,
+   "feed_rows": 14501,
+   "pc_rows": 606,
    "matched": 30
   },
   "caseking": {
-   "feed_rows": 8493,
-   "pc_rows": 3271,
+   "feed_rows": 8487,
+   "pc_rows": 3268,
    "matched": 168
   },
   "conrad-be": {
-   "feed_rows": 783160,
-   "pc_rows": 2641,
+   "feed_rows": 783557,
+   "pc_rows": 2640,
    "matched": 45
   }
  },
@@ -36,7 +36,7 @@
    [
     "case",
     "CORSAIR FRAME 4500X RS-R ARGB Schwarz",
-    176.9
+    177.9
    ],
    [
     "case",
@@ -46,7 +46,7 @@
    [
     "case",
     "NZXT H6 Flow - Weiß",
-    93.95
+    94.9
    ],
    [
     "case",
@@ -191,7 +191,7 @@
    [
     "keyboard",
     "Logitech G915 X Lightspeed Wireless Gaming-Tastatur Weiß Qwertz",
-    246.9
+    248.9
    ],
    [
     "keyboard",
@@ -226,7 +226,7 @@
    [
     "keyboard",
     "Logitech MX Keys S for Mac Qwertz Schwarz",
-    75.0
+    84.9
    ],
    [
     "keyboard",
@@ -236,7 +236,7 @@
    [
     "keyboard",
     "Logitech Pebble Keyboard 2 - K380s Grafit Qwertz",
-    30.9
+    33.99
    ],
    [
     "keyboard",
@@ -371,17 +371,17 @@
    [
     "monitor",
     "AOC AGON PRO AGP277QKDC WOLED",
-    749.0
+    764.0
    ],
    [
     "monitor",
     "AOC AGON PRO AGP346UCSD QD-OLED",
-    949.0
+    968.9
    ],
    [
     "monitor",
     "AOC AGON PRO AGP497UCZD QD-OLED Curved",
-    949.0
+    1189.0
    ],
    [
     "monitor",
@@ -406,12 +406,12 @@
    [
     "monitor",
     "AOC CU34G2XP/BK + Vortech Monitorhalterung mit Gasfeder",
-    425.0
+    442.9
    ],
    [
     "monitor",
     "AOC CU34G2XP/BK Curved",
-    355.0
+    372.9
    ],
    [
     "monitor",
@@ -491,17 +491,12 @@
    [
     "monitor",
     "AOC Q27G4ZR",
-    199.9
+    199.95
    ],
    [
     "monitor",
     "AOC U27B3AF",
     168.9
-   ],
-   [
-    "monitor",
-    "AOC U27G4R",
-    288.9
    ],
    [
     "monitor",
@@ -676,12 +671,12 @@
    [
     "monitor",
     "ASUS TUF Gaming VG27AQ5A",
-    190.99
+    191.0
    ],
    [
     "monitor",
     "ASUS TUF Gaming VG27AQ5A + BlueBuilt Monitorhalterung für 2 Monitore",
-    442.99
+    443.0
    ],
    [
     "monitor",
@@ -761,7 +756,7 @@
    [
     "monitor",
     "Acer PD193QEbmiuux5",
-    307.9
+    296.9
    ],
    [
     "monitor",
@@ -771,7 +766,7 @@
    [
     "monitor",
     "Apple Studio Display (2026) mit VESA Montage",
-    1484.0
+    1534.0
    ],
    [
     "monitor",
@@ -856,7 +851,7 @@
    [
     "monitor",
     "Dell Pro Plus P3425WE Curved",
-    435.9
+    429.9
    ],
    [
     "monitor",
@@ -927,11 +922,6 @@
     "monitor",
     "GIGABYTE M27UP",
     299.0
-   ],
-   [
-    "monitor",
-    "GIGABYTE MO27Q28GR WOLED",
-    459.0
    ],
    [
     "monitor",
@@ -1135,11 +1125,6 @@
    ],
    [
     "monitor",
-    "LG UltraWide 34U64XB-B Curved",
-    296.9
-   ],
-   [
-    "monitor",
     "LG gram +view 17MT70",
     369.0
    ],
@@ -1276,7 +1261,7 @@
    [
     "monitor",
     "MSI MAG 274UPDFDE E16M",
-    444.9
+    444.95
    ],
    [
     "monitor",
@@ -1395,6 +1380,11 @@
    ],
    [
     "monitor",
+    "MSI PRO MP272PMG",
+    136.9
+   ],
+   [
+    "monitor",
     "MSI PRO MP275QPDG",
     269.0
    ],
@@ -1436,7 +1426,7 @@
    [
     "monitor",
     "Philips 245B1",
-    205.9
+    216.9
    ],
    [
     "monitor",
@@ -1770,16 +1760,6 @@
    ],
    [
     "monitor",
-    "Samsung Odyssey G5 LC34G55TWWPXEN Curved",
-    266.9
-   ],
-   [
-    "monitor",
-    "Samsung Odyssey G5 LC34G55TWWPXEN Curved + Vortech Monitorhalterung mit Gasfeder",
-    346.9
-   ],
-   [
-    "monitor",
     "Samsung Odyssey G6 G60F LS27FG602EUXEN",
     247.9
    ],
@@ -1825,11 +1805,6 @@
    ],
    [
     "monitor",
-    "Samsung Odyssey OLED G80SD",
-    847.9
-   ],
-   [
-    "monitor",
     "Samsung S55GH LS34H550GAUXEN Curved",
     205.9
    ],
@@ -1851,7 +1826,7 @@
    [
     "monitor",
     "Samsung Smart Monitor M8 M80F LS32FM801UUXEN",
-    423.9
+    440.0
    ],
    [
     "monitor",
@@ -1916,22 +1891,12 @@
    [
     "monitor",
     "TCL P2 27P2A Pro",
-    269.0
+    270.9
    ],
    [
     "monitor",
     "TCL X3 32X3A",
     899.0
-   ],
-   [
-    "monitor",
-    "Vortech Prestige 27 Zoll 4K",
-    249.0
-   ],
-   [
-    "monitor",
-    "Vortech Prestige 27 Zoll 4K + Vortech Monitorhalterung mit Gasfeder",
-    324.0
    ],
    [
     "monitor",
@@ -1986,7 +1951,7 @@
    [
     "monitor",
     "iiyama ProLite T2455MSC-B2",
-    316.9
+    329.0
    ],
    [
     "monitor",
@@ -2221,7 +2186,7 @@
    [
     "mouse",
     "Corsair Harpoon v2 Kabellose Gaming-Maus",
-    69.99
+    61.9
    ],
    [
     "mouse",
@@ -2250,11 +2215,6 @@
    ],
    [
     "mouse",
-    "Gaming-Maus Corsair Harpoon RGB Pro",
-    30.99
-   ],
-   [
-    "mouse",
     "HP 220 Kabellose Maus Schwarz",
     21.99
    ],
@@ -2276,7 +2236,7 @@
    [
     "mouse",
     "HP 400 Leise Kabellose Maus Schwarz",
-    32.99
+    30.9
    ],
    [
     "mouse",
@@ -2341,12 +2301,12 @@
    [
     "mouse",
     "Kabellose Maus Logitech Signature M650 L Grafit",
-    34.9
+    41.9
    ],
    [
     "mouse",
     "Kabellose Maus Logitech Signature M650 L Grafit für Linkshänder",
-    34.9
+    41.9
    ],
    [
     "mouse",
@@ -2391,12 +2351,12 @@
    [
     "mouse",
     "Logitech ERGO M575S Wireless Trackball Maus Schwarz",
-    37.9
+    45.9
    ],
    [
     "mouse",
     "Logitech ERGO M575S Wireless Trackball Maus Weiß",
-    37.9
+    45.9
    ],
    [
     "mouse",
@@ -2411,7 +2371,7 @@
    [
     "mouse",
     "Logitech G PRO X Superlight 2 DEX Lightspeed Kabellose Gaming-Maus Schwarz",
-    104.9
+    123.9
    ],
    [
     "mouse",
@@ -2426,17 +2386,17 @@
    [
     "mouse",
     "Logitech G PRO X Superlight 2 Lightspeed Kabellose Gaming-Maus Magenta",
-    109.99
+    122.9
    ],
    [
     "mouse",
     "Logitech G PRO X Superlight 2 Lightspeed Kabellose Gaming-Maus Schwarz",
-    102.9
+    121.9
    ],
    [
     "mouse",
     "Logitech G PRO X Superlight 2 Lightspeed Kabellose Gaming-Maus Weiß",
-    104.9
+    123.9
    ],
    [
     "mouse",
@@ -2451,17 +2411,12 @@
    [
     "mouse",
     "Logitech G203 Lightsync Gaming-Maus Schwarz",
-    24.9
+    34.9
    ],
    [
     "mouse",
     "Logitech G305 Lightspeed Kabellose Gaming-Maus",
     52.9
-   ],
-   [
-    "mouse",
-    "Logitech G305 X Superlight Kabellose Gaming-Maus Schwarz",
-    65.9
    ],
    [
     "mouse",
@@ -2471,7 +2426,7 @@
    [
     "mouse",
     "Logitech G309 Lightspeed Kabellose Gaming-Maus Schwarz",
-    55.9
+    65.9
    ],
    [
     "mouse",
@@ -2486,7 +2441,7 @@
    [
     "mouse",
     "Logitech G502 X Lightspeed Kabellose Gaming-Maus Schwarz",
-    84.95
+    102.9
    ],
    [
     "mouse",
@@ -2501,7 +2456,7 @@
    [
     "mouse",
     "Logitech G502 X Schwarz",
-    51.9
+    59.9
    ],
    [
     "mouse",
@@ -2511,32 +2466,32 @@
    [
     "mouse",
     "Logitech Lift Vertikale ergonomische Maus Rosa",
-    48.99
+    59.9
    ],
    [
     "mouse",
     "Logitech Lift Vertikale ergonomische Maus Schwarz",
-    43.99
+    59.9
    ],
    [
     "mouse",
     "Logitech Lift Vertikale ergonomische Maus Weiß",
-    46.9
+    59.9
    ],
    [
     "mouse",
     "Logitech Lift Vertikale ergonomische Maus für Linkshänder Schwarz",
-    49.9
+    59.9
    ],
    [
     "mouse",
     "Logitech Lift für Mac Vertikale Ergonomische Maus Weiß",
-    45.9
+    59.9
    ],
    [
     "mouse",
     "Logitech M220 Silent Kabellose Maus Schwarz",
-    19.9
+    23.9
    ],
    [
     "mouse",
@@ -2576,37 +2531,37 @@
    [
     "mouse",
     "Logitech MX Ergo S Advanced Wireless Trackball Maus Schwarz",
-    69.0
+    81.9
    ],
    [
     "mouse",
     "Logitech MX Master 3S Bluetooth Edition",
-    72.9
+    80.95
    ],
    [
     "mouse",
     "Logitech MX Master 4 Graphite",
-    99.99
+    104.99
    ],
    [
     "mouse",
     "Logitech MX Master 4 Pale Grey",
-    91.99
+    100.9
    ],
    [
     "mouse",
     "Logitech MX Master 4 für Mac Silber",
-    90.9
+    101.9
    ],
    [
     "mouse",
     "Logitech MX Master 4 für Mac Space Schwarz",
-    99.99
+    104.99
    ],
    [
     "mouse",
     "Logitech MX Vertikale ergonomische Maus",
-    64.9
+    79.9
    ],
    [
     "mouse",
@@ -2626,12 +2581,12 @@
    [
     "mouse",
     "Logitech Pebble Mouse 2 M350s Graphite",
-    21.9
+    23.9
    ],
    [
     "mouse",
     "Logitech Signature Comfort Plus M850 L Kabellose Maus Graphite",
-    51.9
+    54.99
    ],
    [
     "mouse",
@@ -2641,17 +2596,17 @@
    [
     "mouse",
     "Logitech Signature M550 L Kabellose Maus Schwarz",
-    30.9
+    37.9
    ],
    [
     "mouse",
     "Logitech Signature M650 Kabellose Maus Graphit",
-    31.9
+    38.9
    ],
    [
     "mouse",
     "Logitech Wireless Mouse M185",
-    15.9
+    19.9
    ],
    [
     "mouse",
@@ -2691,7 +2646,7 @@
    [
     "mouse",
     "Razer Cobra Kabelgebundene Gaming-Maus - Pokémon Espeon/Umbreon Edition",
-    76.9
+    75.95
    ],
    [
     "mouse",
@@ -2716,7 +2671,7 @@
    [
     "mouse",
     "Razer Naga V3 Pro Kabellose Gaming-Maus",
-    196.9
+    189.9
    ],
    [
     "mouse",
@@ -2741,7 +2696,7 @@
    [
     "mouse",
     "Razer Viper V4 Pro Wireless Gaming-Maus Weiß",
-    145.9
+    139.99
    ],
    [
     "mouse",
@@ -2756,7 +2711,7 @@
    [
     "mouse",
     "Satechi Slim EX Kabellose Maus Silber",
-    32.9
+    33.9
    ],
    [
     "mouse",
@@ -2766,12 +2721,12 @@
    [
     "mouse",
     "SteelSeries Aerox 3 Gen 2 Kabellose Gaming-Maus Magenta",
-    86.95
+    86.99
    ],
    [
     "mouse",
     "SteelSeries Aerox 3 Gen 2 Kabellose Gaming-Maus Shadow",
-    86.95
+    86.99
    ],
    [
     "mouse",
@@ -2791,7 +2746,7 @@
    [
     "mouse",
     "SteelSeries Rival 3 Gen 2 Gaming-Maus Weiß",
-    39.9
+    39.99
    ],
    [
     "mouse",
@@ -2866,7 +2821,7 @@
    [
     "mouse",
     "Vortech Essential Kabelgebundene Gaming-Maus Schwarz",
-    31.99
+    29.99
    ],
    [
     "mouse",
@@ -3799,11 +3754,6 @@
     "case",
     "HYTE X50 Midi Tower - Matcha Milk",
     119.9
-   ],
-   [
-    "case",
-    "HYTE X50 Midi Tower - Pitch Black",
-    59.9
    ],
    [
     "case",
@@ -7954,11 +7904,6 @@
     "fans",
     "Corsair iCUE LINK QX140 RGB Series, PWM Lüfter - 140mm, weiß",
     49.9
-   ],
-   [
-    "fans",
-    "Corsair iCUE LINK RX120 RGB Series, PWM Lüfter - 120mm, weiß",
-    34.9
    ],
    [
     "fans",
@@ -13147,11 +13092,6 @@
    ],
    [
     "mouse",
-    "ATK Dragonfly A9 Air+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8.000Hz - schwarz",
-    49.9
-   ],
-   [
-    "mouse",
     "ATK Dragonfly A9 Air+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8.000Hz - weiß",
     49.9
    ],
@@ -17950,7 +17890,7 @@
    [
     "case",
     "Fractal Design Pop Silent Tower PC-behuizing Zwart",
-    139.99
+    169.99
    ],
    [
     "case",
@@ -18426,11 +18366,6 @@
     "case",
     "Kolink OBSERVATORY LITE MESH Midi-tower Gaming-behuizing Zwart",
     65.99
-   ],
-   [
-    "case",
-    "Kolink Observatory HF Mesh Midi-tower PC-behuizing Zwart 2 voorgeïnstalleerde ventilators,",
-    59.99
    ],
    [
     "case",
@@ -19444,7 +19379,7 @@
    ],
    [
     "cooler",
-    "Alpenföhn Ben Nevis CPU-koellichaam met ventilator Intel LGA 2011, Intel LGA 2011v3, Intel",
+    "Alpenföhn Ben Nevis CPU-koellichaam met ventilator",
     20.99
    ],
    [
@@ -19535,7 +19470,7 @@
    [
     "cooler",
     "Cooler Master MAP-T6PN-225PK-R1 CPU-koellichaam met ventilator Intel LGA 1150, Intel LGA 1",
-    83.99
+    99.99
    ],
    [
     "cooler",
@@ -19874,7 +19809,7 @@
    ],
    [
     "cooler",
-    "Noctua NH-U9S CH.Bk CPU-koellichaam met ventilator",
+    "Noctua NH-U9S CH.Bk CPU-koellichaam met ventilator Intel LGA 1150, Intel LGA 1151, Intel L",
     91.99
    ],
    [
@@ -22524,11 +22459,6 @@
    ],
    [
     "mobo",
-    "ASUS PRIME Z790M-PLUS Intel Z790 LGA 1700 micro-ATX",
-    234.99
-   ],
-   [
-    "mobo",
     "Asus 90MB1EK0-M1EAYC Moederbord Socket Intel LGA 1700 Vormfactor Micro-ATX Moederbord chip",
     204.99
    ],
@@ -22711,6 +22641,11 @@
     "mobo",
     "Asus PRIME Z790-P WIFI Moederbord Socket Intel LGA 1700 Vormfactor ATX Moederbord chipset ",
     239.99
+   ],
+   [
+    "mobo",
+    "Asus PRIME Z790M-PLUS Moederbord Socket Intel LGA 1700 Vormfactor Micro-ATX Moederbord chi",
+    234.99
    ],
    [
     "mobo",
@@ -23635,7 +23570,7 @@
    [
     "monitor",
     "Acer PD163Qbm LED-monitor Energielabel E (A - G) 39.6 cm (15.6 inch) 1920 x 1080 Pixel 16:",
-    345.0
+    425.0
    ],
    [
     "monitor",
@@ -23864,7 +23799,7 @@
    ],
    [
     "monitor",
-    "Asus MB16AHP LED-monitor 39.6 cm (15.6 inch) Energielabel F (A - G) 1920 x 1080 Pixel Full",
+    "Asus MB16AHP LED-monitor Energielabel F (A - G) 39.6 cm (15.6 inch) 1920 x 1080 Pixel 16:9",
     365.0
    ],
    [
@@ -24509,7 +24444,7 @@
    ],
    [
     "monitor",
-    "Hannspree HO165PTB LCD-monitor 39.6 cm (15.6 inch) Energielabel C (A - G) 1920 x 1080 Pixe",
+    "Hannspree HO165PTB LCD-monitor Energielabel C (A - G) 39.6 cm (15.6 inch) 1920 x 1080 Pixe",
     365.0
    ],
    [
@@ -24744,7 +24679,7 @@
    ],
    [
     "monitor",
-    "Iiyama ProLite TF2234MC-B7X LCD-monitor 54.6 cm (21.5 inch) Energielabel F (A - G) 1920 x ",
+    "Iiyama ProLite TF2234MC-B7X LCD-monitor Energielabel F (A - G) 54.6 cm (21.5 inch) 1920 x ",
     515.0
    ],
    [
@@ -24829,7 +24764,7 @@
    ],
    [
     "monitor",
-    "LC Power LC-M39-QHD-165-C Gaming monitor Energielabel G (A - G) 97.8 cm (38.5 inch) 2560 x",
+    "LC Power LC-M39-QHD-165-C Gaming monitor 97.8 cm (38.5 inch) Energielabel G (A - G) 2560 x",
     535.0
    ],
    [
@@ -25149,7 +25084,7 @@
    ],
    [
     "monitor",
-    "Philips 242S1AE LCD-monitor 61 cm (24 inch) Energielabel E (A - G) 1920 x 1080 Pixel Full ",
+    "Philips 242S1AE LCD-monitor Energielabel E (A - G) 61 cm (24 inch) 1920 x 1080 Pixel 16:9 ",
     134.99
    ],
    [
@@ -25234,7 +25169,7 @@
    ],
    [
     "monitor",
-    "Philips Monitore 325E1C LCD-monitor 81.3 cm (32 inch) Energielabel G (A - G) 2560 x 1440 P",
+    "Philips Monitore 325E1C LCD-monitor Energielabel G (A - G) 81.3 cm (32 inch) 2560 x 1440 P",
     269.0
    ],
    [
@@ -25259,7 +25194,7 @@
    ],
    [
     "monitor",
-    "Philips V-Line 222V8LA/00 LCD-monitor Energielabel E (A - G) 54.6 cm (21.5 inch) 1920 x 10",
+    "Philips V-Line 222V8LA/00 LCD-monitor 54.6 cm (21.5 inch) Energielabel E (A - G) 1920 x 10",
     99.99
    ],
    [
@@ -25335,7 +25270,7 @@
    [
     "monitor",
     "Samsung S32FM801UU LED-monitor Energielabel F (A - G) 81.3 cm (32 inch) 3840 x 2160 Pixel ",
-    609.0
+    725.0
    ],
    [
     "monitor",
@@ -25439,12 +25374,12 @@
    ],
    [
     "monitor",
-    "Viewsonic TD2223 LED-monitor Energielabel E (A - G) 55.9 cm (22 inch) 1920 x 1080 Pixel 16",
+    "Viewsonic TD2223 LED-monitor 55.9 cm (22 inch) Energielabel E (A - G) 1920 x 1080 Pixel Fu",
     285.0
    ],
    [
     "monitor",
-    "Viewsonic VA2215-H LED-monitor 54.6 cm (21.5 inch) Energielabel F (A - G) 1920 x 1080 Pixe",
+    "Viewsonic VA2215-H LED-monitor Energielabel F (A - G) 54.6 cm (21.5 inch) 1920 x 1080 Pixe",
     93.99
    ],
    [
@@ -25509,6 +25444,11 @@
    ],
    [
     "monitor",
+    "Viewsonic VG2748A-2 LED-monitor Energielabel E (A - G) 68.6 cm (27 inch) 1920 x 1080 Pixel",
+    204.99
+   ],
+   [
+    "monitor",
     "Viewsonic VG3419C-2 LED-monitor Energielabel F (A - G) 86.4 cm (34 inch) 3440 x 1440 Pixel",
     305.0
    ],
@@ -25524,7 +25464,7 @@
    ],
    [
     "monitor",
-    "Viewsonic VP2785-4K LCD-monitor 68.6 cm (27 inch) Energielabel G (A - G) 3840 x 2160 Pixel",
+    "Viewsonic VP2785-4K LCD-monitor Energielabel G (A - G) 68.6 cm (27 inch) 3840 x 2160 Pixel",
     1345.0
    ],
    [
@@ -25574,7 +25514,7 @@
    ],
    [
     "monitor",
-    "Viewsonic VX3276-2K-MHD-2 LED-monitor 80 cm (31.5 inch) Energielabel G (A - G) 2560 x 1440",
+    "Viewsonic VX3276-2K-MHD-2 LED-monitor Energielabel G (A - G) 80 cm (31.5 inch) 2560 x 1440",
     255.0
    ],
    [
@@ -26044,7 +25984,7 @@
    ],
    [
     "mouse",
-    "Evoluent D Small Ergonomische muis USB Maat: S Laser Meerdere kleuren 6 Toetsen 2400 dpi E",
+    "Evoluent D Small Ergonomische muis USB Laser Meerdere kleuren 6 Toetsen 2400 dpi Ergonomis",
     109.99
    ],
    [
@@ -26904,12 +26844,12 @@
    ],
    [
     "mouse",
-    "Logitech Signature M650 L Muis Radiografisch, Bluetooth Optisch Graphite 5 Toetsen 4000 dp",
+    "Logitech Signature M650 L Muis Radiografisch, Bluetooth Maat: L Optisch Graphite 5 Toetsen",
     32.99
    ],
    [
     "mouse",
-    "Logitech Signature M650 L Muis Radiografisch, Bluetooth Optisch Wit 5 Toetsen 4000 dpi Erg",
+    "Logitech Signature M650 L Muis Radiografisch, Bluetooth Maat: L Optisch Wit 5 Toetsen 4000",
     40.99
    ],
    [
@@ -27139,7 +27079,7 @@
    ],
    [
     "mouse",
-    "R-GO Tools HE (RGOHELAWL) Ergonomische muis Radiografisch Maat: L Optisch Zwart/zilver 5 T",
+    "R-GO Tools HE (RGOHELAWL) Ergonomische muis Radiografisch Optisch Zwart/zilver 5 Toetsen 2",
     104.99
    ],
    [
@@ -27159,7 +27099,7 @@
    ],
    [
     "mouse",
-    "R-GO Tools RGOHELE Ergonomische muis USB Maat: M Optisch Zwart, Zilver 4 Toetsen 1750 dpi ",
+    "R-GO Tools RGOHELE Ergonomische muis USB Optisch Zwart, Zilver 4 Toetsen 1750 dpi Ergonomi",
     75.99
    ],
    [
@@ -28225,7 +28165,7 @@
    [
     "psu",
     "FSP Fortron PPA8504214 PC-netvoeding 850 W ATX 80 Plus Gold",
-    134.99
+    179.99
    ],
    [
     "psu",
@@ -28245,7 +28185,7 @@
    [
     "psu",
     "FSP PPA8503510 PC-netvoeding 850 W ATX 80 Plus",
-    255.0
+    305.0
    ],
    [
     "psu",
@@ -28734,6 +28674,21 @@
    ],
    [
     "psu",
+    "Thermaltake AC/DC-inbouwnetvoeding 1000 W ATX 80 Plus Gold",
+    154.99
+   ],
+   [
+    "psu",
+    "Thermaltake AC/DC-inbouwnetvoeding 750 W ATX 80 Plus Gold",
+    114.99
+   ],
+   [
+    "psu",
+    "Thermaltake AC/DC-inbouwnetvoeding 850 W ATX 80 Plus Gold",
+    129.99
+   ],
+   [
+    "psu",
     "Thermaltake GERMAN SERIES BERLIN PC-netvoeding 750 W ATX 80 Plus",
     75.99
    ],
@@ -28776,21 +28731,6 @@
     "psu",
     "Thermaltake Smart BM3 PC-netvoeding 750 W ATX 80 Plus Bronze",
     61.99
-   ],
-   [
-    "psu",
-    "Thermaltake THERMALTAKE - AC/DC-Einbaunetzteil ATX 80PLUS Gold - PC-/Server Netzteil - ATX",
-    114.99
-   ],
-   [
-    "psu",
-    "Thermaltake THERMALTAKE - AC/DC-Einbaunetzteil ATX 80PLUS Gold - PC-/Server Netzteil - ATX",
-    129.99
-   ],
-   [
-    "psu",
-    "Thermaltake THERMALTAKE - AC/DC-Einbaunetzteil ATX 80PLUS Gold - PC-/Server Netzteil - ATX",
-    154.99
    ],
    [
     "psu",
@@ -29279,11 +29219,6 @@
    ],
    [
     "ssd",
-    "Transcend 110S 256 GB NVMe/PCIe M.2 SSD 2280 harde schijf M.2 NVMe PCIe 3.0 x4 Retail TS25",
-    129.99
-   ],
-   [
-    "ssd",
     "Transcend 110S NVMe/PCIe M.2 SSD 2280 harde schijf 128 GB M.2 NVMe PCIe 3.0 x4",
     73.99
    ],
@@ -29291,6 +29226,11 @@
     "ssd",
     "Transcend 110S TS1TMTE110S NVMe/PCIe M.2 SSD 2280 harde schijf 1 TB M.2 NVMe PCIe 3.0 x4",
     535.0
+   ],
+   [
+    "ssd",
+    "Transcend 110S TS256GMTE110S NVMe/PCIe M.2 SSD 2280 harde schijf 256 GB M.2 NVMe PCIe 3.0 ",
+    129.99
    ],
    [
     "ssd",
@@ -29419,7 +29359,7 @@
    ],
    [
     "ssd",
-    "Transcend 830S 128 GB SATA M.2 SSD 2280 harde schijf M.2 SATA 6 Gb/s Retail TS128GMTS830S",
+    "Transcend 830S SATA M.2 SSD 2280 harde schijf 128 GB M.2 SATA 6 Gb/s",
     93.99
    ],
    [
@@ -29441,6 +29381,11 @@
     "ssd",
     "Transcend HSD372M 64 GB Half-Slim SSD industriële harde schijf SATA III Industrial TS64GHS",
     385.0
+   ],
+   [
+    "ssd",
+    "Transcend MSA230S 128 GB mSATA SSD harde schijf mSATA Retail TS128GMSA230S",
+    93.99
    ],
    [
     "ssd",
@@ -29699,11 +29644,6 @@
    ],
    [
     "ssd",
-    "Transcend TS128GMSA230S mSATA SSD harde schijf 128 GB mSATA",
-    93.99
-   ],
-   [
-    "ssd",
     "Transcend TS128GMTS430S SATA M.2 SSD 2242 harde schijf 128 GB M.2 SATA 6 Gb/s",
     83.99
    ],
@@ -29776,11 +29716,6 @@
     "ssd",
     "Western Digital WD Red™ SA500 SATA M.2 SSD 2280 harde schijf 2 TB M.2 SATA 6 Gb/s",
     509.0
-   ],
-   [
-    "ssd",
-    "Western Digital WD_Black™ SN850P 4 TB M.2 SSD 2280 harde schijf PCIe NVMe 4.0 x4 WDBBYV004",
-    1349.0
    ]
   ]
  }
