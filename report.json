@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-29T12:44:49Z",
+ "updated": "2026-12-30T11:58:17Z",
  "stores": {
   "coolblue-de": {
-   "feed_rows": 14122,
-   "pc_rows": 609,
-   "matched": 33
+   "feed_rows": 14181,
+   "pc_rows": 604,
+   "matched": 32
   },
   "caseking": {
-   "feed_rows": 8450,
-   "pc_rows": 3266,
-   "matched": 168
+   "feed_rows": 8428,
+   "pc_rows": 3248,
+   "matched": 166
   },
   "conrad-be": {
-   "feed_rows": 795255,
-   "pc_rows": 2614,
+   "feed_rows": 783467,
+   "pc_rows": 2604,
    "matched": 45
   }
  },
@@ -49,11 +49,6 @@
     139.9
    ],
    [
-    "case",
-    "be quiet! Pure Base 501 Airflow Schwarz",
-    76.9
-   ],
-   [
     "gpu",
     "INNO3D GeForce RTX 5070 TWIN X2 12GB + Corsair RM850x",
     1217.0
@@ -61,7 +56,7 @@
    [
     "gpu",
     "INNO3D GeForce RTX 5070 Ti X3 16GB + Corsair RM850x",
-    1790.0
+    1836.0
    ],
    [
     "gpu",
@@ -150,17 +145,7 @@
    ],
    [
     "keyboard",
-    "Logitech G PRO X2 RAPID TKL Gaming-Tastatur Weiß Qwertz",
-    229.99
-   ],
-   [
-    "keyboard",
     "Logitech G Pro X TKL Rapid Gaming-Tastatur Schwarz QWERTZ",
-    129.9
-   ],
-   [
-    "keyboard",
-    "Logitech G Pro X TKL Rapid Gaming-Tastatur Weiß QWERTZ",
     129.9
    ],
    [
@@ -181,7 +166,7 @@
    [
     "keyboard",
     "Logitech G515 TKL Lightspeed Gaming-Tastatur QWERTZ Schwarz",
-    103.9
+    101.9
    ],
    [
     "keyboard",
@@ -230,18 +215,13 @@
    ],
    [
     "keyboard",
-    "Logitech MX Keys S for Mac Qwertz Schwarz",
-    86.9
-   ],
-   [
-    "keyboard",
     "Logitech MX Mechanical Kabellos Tastatur Metall Qwertz",
     127.9
    ],
    [
     "keyboard",
     "Logitech Pebble Keyboard 2 - K380s Grafit Qwertz",
-    33.99
+    30.9
    ],
    [
     "keyboard",
@@ -411,12 +391,12 @@
    [
     "monitor",
     "AOC CU34G2XP/BK + Vortech Monitorhalterung mit Gasfeder",
-    388.9
+    404.9
    ],
    [
     "monitor",
     "AOC CU34G2XP/BK Curved",
-    318.9
+    334.9
    ],
    [
     "monitor",
@@ -506,7 +486,7 @@
    [
     "monitor",
     "AOC Q27G4ZR",
-    169.9
+    169.95
    ],
    [
     "monitor",
@@ -542,11 +522,6 @@
     "monitor",
     "ASUS ProArt Display PA279CV",
     360.9
-   ],
-   [
-    "monitor",
-    "ASUS ProArt PA278CGRV",
-    319.9
    ],
    [
     "monitor",
@@ -651,7 +626,7 @@
    [
     "monitor",
     "ASUS ROG Swift PG27AQWP-W OLED",
-    1033.0
+    1034.0
    ],
    [
     "monitor",
@@ -720,6 +695,11 @@
    ],
    [
     "monitor",
+    "ASUS TUF Gaming VG34VQL3A",
+    263.9
+   ],
+   [
+    "monitor",
     "ASUS TUF Gaming VG34WQL5A Curved",
     342.9
    ],
@@ -756,7 +736,7 @@
    [
     "monitor",
     "ASUS ZenScreen MQ16FC OLED",
-    275.9
+    240.9
    ],
    [
     "monitor",
@@ -782,11 +762,6 @@
     "monitor",
     "Apple Studio Display (2026) mit VESA Montage",
     1484.0
-   ],
-   [
-    "monitor",
-    "Apple Studio Display Nanotextur (2026) mit neigbarem, höhenverstellbarem Standfuß",
-    2114.0
    ],
    [
     "monitor",
@@ -880,6 +855,11 @@
    ],
    [
     "monitor",
+    "Dell U4025QW",
+    1499.0
+   ],
+   [
+    "monitor",
     "EIZO CS2740",
     1298.0
    ],
@@ -952,11 +932,6 @@
     "monitor",
     "HP Series 5 Pro 524pn",
     175.9
-   ],
-   [
-    "monitor",
-    "HP Series 5 Pro 527pq",
-    213.9
    ],
    [
     "monitor",
@@ -1070,11 +1045,6 @@
    ],
    [
     "monitor",
-    "LG UltraFine 32UQ850V-W",
-    449.0
-   ],
-   [
-    "monitor",
     "LG UltraGear 24G411B-B",
     89.99
    ],
@@ -1142,11 +1112,6 @@
     "monitor",
     "LG UltraWide 34U64XB-B Curved",
     296.9
-   ],
-   [
-    "monitor",
-    "LG gram +view 17MT70",
-    369.0
    ],
    [
     "monitor",
@@ -1226,7 +1191,7 @@
    [
     "monitor",
     "MSI MAG 272F X24",
-    164.9
+    159.9
    ],
    [
     "monitor",
@@ -1260,6 +1225,11 @@
    ],
    [
     "monitor",
+    "MSI MAG 274CF X24 Curved",
+    126.9
+   ],
+   [
+    "monitor",
     "MSI MAG 274CQFDE",
     157.0
    ],
@@ -1270,6 +1240,11 @@
    ],
    [
     "monitor",
+    "MSI MAG 274QPF X32",
+    254.9
+   ],
+   [
+    "monitor",
     "MSI MAG 274QPFDE X30MV",
     329.0
    ],
@@ -1277,11 +1252,6 @@
     "monitor",
     "MSI MAG 274QPFDE X32",
     249.0
-   ],
-   [
-    "monitor",
-    "MSI MAG 274UPDFDE E16M",
-    444.9
    ],
    [
     "monitor",
@@ -1336,7 +1306,7 @@
    [
     "monitor",
     "MSI MAG 401QR",
-    349.99
+    359.99
    ],
    [
     "monitor",
@@ -1347,11 +1317,6 @@
     "monitor",
     "MSI MPG 321CURX QD-OLED Curved",
     882.9
-   ],
-   [
-    "monitor",
-    "MSI MPG 321CURXDE QD-OLED",
-    749.0
    ],
    [
     "monitor",
@@ -1586,7 +1551,7 @@
    [
     "monitor",
     "Philips 45B1U6900C/00",
-    679.0
+    678.99
    ],
    [
     "monitor",
@@ -1701,7 +1666,7 @@
    [
     "monitor",
     "Philips Evnia 34M2C6500/00 QD-OLED Curved",
-    529.99
+    534.95
    ],
    [
     "monitor",
@@ -1775,8 +1740,18 @@
    ],
    [
     "monitor",
+    "Samsung G8 G80SH LS32HG802SUXEN OLED",
+    882.99
+   ],
+   [
+    "monitor",
     "Samsung G8 G81SF LS27FG814SUXEN OLED",
     798.99
+   ],
+   [
+    "monitor",
+    "Samsung Odyssey G5 G55C LS27CG552EUXEN",
+    142.99
    ],
    [
     "monitor",
@@ -2210,6 +2185,16 @@
    ],
    [
     "mouse",
+    "Corsair Scimitar Elite RGB",
+    75.9
+   ],
+   [
+    "mouse",
+    "Corsair Scimitar Elite Wireless SE Gaming-Maus",
+    145.0
+   ],
+   [
+    "mouse",
     "Gaming-Maus Corsair Harpoon RGB Pro",
     30.99
    ],
@@ -2291,7 +2276,7 @@
    [
     "mouse",
     "Kabellose HP Maus 200 Schwarz",
-    19.9
+    17.95
    ],
    [
     "mouse",
@@ -2430,11 +2415,6 @@
    ],
    [
     "mouse",
-    "Logitech G309 Lightspeed Kabellose Gaming-Maus Schwarz",
-    65.9
-   ],
-   [
-    "mouse",
     "Logitech G403 Hero Gaming-Maus",
     48.9
    ],
@@ -2526,7 +2506,7 @@
    [
     "mouse",
     "Logitech MX Anywhere 3S für Mac Schwarz",
-    73.9
+    74.9
    ],
    [
     "mouse",
@@ -2596,7 +2576,7 @@
    [
     "mouse",
     "Logitech Signature M550 L Kabellose Maus Schwarz",
-    37.9
+    38.9
    ],
    [
     "mouse",
@@ -2666,7 +2646,7 @@
    [
     "mouse",
     "Razer DeathAdder V4 Pro Gaming-Maus",
-    125.99
+    126.9
    ],
    [
     "mouse",
@@ -2716,7 +2696,7 @@
    [
     "mouse",
     "Satechi Slim EX Kabellose Maus Silber",
-    33.9
+    34.9
    ],
    [
     "mouse",
@@ -2806,7 +2786,7 @@
    [
     "mouse",
     "Turtle Beach Kone II AIR Wireless Gaming-Maus Schwarz",
-    119.9
+    107.9
    ],
    [
     "mouse",
@@ -3169,11 +3149,6 @@
     "case",
     "Antec C8 PC-Gehäuse, Big-Tower, ATX, Tempered Glass -schwarz",
     124.9
-   ],
-   [
-    "case",
-    "Antec CX600M Wood PC Gehäuse, Mini-Tower, Micro-ATX, Tempered Glass - schwarz, Holz",
-    59.9
    ],
    [
     "case",
@@ -4217,11 +4192,6 @@
    ],
    [
     "case",
-    "Kolink Inspire K9 ARGB Midi-Tower - schwarz",
-    19.9
-   ],
-   [
-    "case",
     "Kolink Observatory HF Mesh ARGB Midi-Tower - weiß",
     29.9
    ],
@@ -4527,21 +4497,6 @@
    ],
    [
     "case",
-    "Montech AIR 100 ARGB, Micro-ATX, Tempered Glass - weiß",
-    54.9
-   ],
-   [
-    "case",
-    "Montech AIR 100 LITE PC Gehäuse, Midi-Tower, Micro-ATX, Tempered Glass - weiß",
-    45.9
-   ],
-   [
-    "case",
-    "Montech AIR 1000 Silent, Midi-Tower - schwarz",
-    64.9
-   ],
-   [
-    "case",
     "Montech HERITAGE PC-Gehäuse, Midi-Tower, Micro-ATX, Tempered Glass - weiß",
     79.9
    ],
@@ -4558,7 +4513,7 @@
    [
     "case",
     "Montech KING 95 PRO Midi-Tower, Tempered Glass, ARGB - schwarz",
-    134.9
+    149.9
    ],
    [
     "case",
@@ -4567,33 +4522,13 @@
    ],
    [
     "case",
-    "Montech Sky 3 PC-Gehäuse, Midi-Tower, ATX, ARGB, Tempered Glass - schwarz",
-    75.9
-   ],
-   [
-    "case",
     "Montech Sky 3 PC-Gehäuse, Midi-Tower, ATX, ARGB, Tempered Glass - weiß",
     89.9
    ],
    [
     "case",
-    "Montech X3 Glass Midi-Tower, RGB, Tempered Glass - schwarz",
-    49.9
-   ],
-   [
-    "case",
     "Montech X3 Glass PC-Gehäuse, Midi-Tower, ATX, RGB, Tempered Glass - weiß",
     54.9
-   ],
-   [
-    "case",
-    "Montech X5M PC-Gehäuse, Midi-Tower, Micro-ATX, ARGB, Tempered Glass - schwarz",
-    49.9
-   ],
-   [
-    "case",
-    "Montech XR Midi-Tower, Tempered Glass - weiß",
-    56.9
    ],
    [
     "case",
@@ -6317,11 +6252,6 @@
    ],
    [
     "cooler",
-    "Montech HyperFlow Silent AiO Wasserkühlung - 360mm, schwarz",
-    84.9
-   ],
-   [
-    "cooler",
     "Montech HyperFlow Silent AiO Wasserkühlung - 360mm, weiß",
     79.9
    ],
@@ -7348,6 +7278,11 @@
    [
     "fans",
     "APNX FP1-R PWM-Lüfter, Reverse Blade, PWM, ARGB - 3er-Pack, schwarz",
+    16.9
+   ],
+   [
+    "fans",
+    "APNX FP1-R PWM-Lüfter, Reverse Blade, PWM, ARGB - 3er-Pack, weiß",
     16.9
    ],
    [
@@ -8697,7 +8632,7 @@
    ],
    [
     "fans",
-    "Lian Li UNI FAN SL-INF Wireless Lüfter, ARGB, PWM - 3er-Pack, mit Controller, 120mm, weiß",
+    "Lian Li UNI FAN SL-INF Wireless Lüfter, ARGB, PWM - 3er-Pack, mit Controller, 120mm, schwa",
     89.9
    ],
    [
@@ -8877,11 +8812,6 @@
    ],
    [
     "fans",
-    "Montech AX140 PWM ARGB Lüfter - 140mm, schwarz",
-    5.6
-   ],
-   [
-    "fans",
     "Montech AX140 PWM ARGB Lüfter - 140mm, weiß",
     6.3
    ],
@@ -8922,11 +8852,6 @@
    ],
    [
     "fans",
-    "Montech RX120 PRO PWM Reverse Lüfter, ARGB - 120mm, weiß",
-    5.9
-   ],
-   [
-    "fans",
     "Montech RX120 PRO PWM Reverse Lüfter, ARGB - 3er-Pack, 120mm, schwarz",
     49.9
    ],
@@ -8944,11 +8869,6 @@
     "fans",
     "Montech RX120 PWM ARGB Reverse Lüfter - 120mm, weiß",
     9.9
-   ],
-   [
-    "fans",
-    "Montech RX140 PWM ARGB Reverse Lüfter - 140mm, schwarz",
-    13.9
    ],
    [
     "fans",
@@ -10532,11 +10452,6 @@
    ],
    [
     "keyboard",
-    "Ducky One 3 Yellow SF Gaming Tastatur, RGB LED - MX-Black",
-    19.9
-   ],
-   [
-    "keyboard",
     "Ducky One 3 Yellow TKL Gaming Tastatur, RGB LED - MX-Speed-Silver",
     19.9
    ],
@@ -10619,11 +10534,6 @@
     "keyboard",
     "Glorious GMMK Pro mechanische Tastatur, 75% - Pre-built, ISO UK-Layout - weiß",
     91.9
-   ],
-   [
-    "keyboard",
-    "Glorious GPBT Gradient Keycaps, ANSI Layout (US), PBT, Dye-Sub - Nebula",
-    4.9
    ],
    [
     "keyboard",
@@ -10879,11 +10789,6 @@
     "mobo",
     "ASRock B550 PG Riptide, AMD B550 Mainboard - Sockel AM4",
     112.9
-   ],
-   [
-    "mobo",
-    "ASRock B550M Pro4, AMD B550 Mainboard - Sockel AM4",
-    92.9
    ],
    [
     "mobo",
@@ -13079,11 +12984,6 @@
     "mouse",
     "ATK Blazing Sky GHOST Ultimate+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8.000Hz",
     74.9
-   ],
-   [
-    "mouse",
-    "ATK Dragonfly A9 Air+ kabellose Gaming-Maus, PAW3955 Master, 50.000 DPI, 8.000Hz - schwarz",
-    49.9
    ],
    [
     "mouse",
@@ -16840,7 +16740,7 @@
    [
     "case",
     "AZZA COVE WHITE Midi-tower PC-behuizing Zwart 3 voorgeïnstalleerde LED-ventilators, 1 voor",
-    134.99
+    139.99
    ],
    [
     "case",
@@ -16915,7 +16815,7 @@
    [
     "case",
     "Antec ANTEC FLUX M ATX/Micro-ATX/ITX Midi Towe Micro-tower PC-behuizing Zwart",
-    79.99
+    81.99
    ],
    [
     "case",
@@ -16924,13 +16824,8 @@
    ],
    [
     "case",
-    "Antec ANTEC Performance P6 Neo ARGB PC Gehäuse Midi-tower PC-behuizing Zwart",
-    75.99
-   ],
-   [
-    "case",
     "Antec ANTEC Performance P7S Mid Tower ATX M-AT Midi-tower PC-behuizing Zwart",
-    81.99
+    83.99
    ],
    [
     "case",
@@ -17230,7 +17125,7 @@
    [
     "case",
     "Chieftec CT-01B-OP Mini-tower PC-behuizing Zwart",
-    81.99
+    79.99
    ],
    [
     "case",
@@ -17255,11 +17150,6 @@
    [
     "case",
     "Chieftec HO-11B Tower PC-behuizing Zwart",
-    93.99
-   ],
-   [
-    "case",
-    "Chieftec HO-12B Tower PC-behuizing Zwart",
     93.99
    ],
    [
@@ -17320,7 +17210,7 @@
    [
     "case",
     "Cooler Master Elite 481 Mini-tower PC-behuizing Wit 3 voorgeïnstalleerde LED-ventilators, ",
-    81.99
+    85.99
    ],
    [
     "case",
@@ -17345,7 +17235,7 @@
    [
     "case",
     "Cooler Master MF600-SGNN-S00 Midi-tower PC-behuizing Zilver Zijvenster",
-    275.0
+    279.0
    ],
    [
     "case",
@@ -17420,7 +17310,7 @@
    [
     "case",
     "Corsair AIR 5400 LX-R LINK Midi-tower PC-behuizing Wit",
-    439.0
+    435.0
    ],
    [
     "case",
@@ -17430,7 +17320,7 @@
    [
     "case",
     "Corsair AIR 5400 RS-R ARGB Midi-tower PC-behuizing Zwart",
-    415.0
+    405.0
    ],
    [
     "case",
@@ -17445,7 +17335,7 @@
    [
     "case",
     "Corsair CC-9011279-WW Midi-tower PC-behuizing Wit",
-    164.99
+    154.99
    ],
    [
     "case",
@@ -17520,7 +17410,7 @@
    [
     "case",
     "Corsair FRAME 4000D RS Midi-tower PC-behuizing Wit Stoffilter",
-    119.99
+    114.99
    ],
    [
     "case",
@@ -17530,7 +17420,7 @@
    [
     "case",
     "Corsair FRAME 4500X LX RGB Midi-tower PC-behuizing Zwart Zijvenster",
-    305.0
+    299.0
    ],
    [
     "case",
@@ -17554,11 +17444,6 @@
    ],
    [
     "case",
-    "Corsair Geh Midi 3500X LXR LINK Midi-tower PC-behuizing Zwart Zijvenster",
-    204.99
-   ],
-   [
-    "case",
     "Corsair Geh Midi 3500X RSR ARGB Midi-tower PC-behuizing, Gaming-behuizing Wit Zijvenster",
     189.99
    ],
@@ -17570,7 +17455,7 @@
    [
     "case",
     "Cougar Airface FLO Midi-tower PC-behuizing, Gaming-behuizing Wit",
-    109.99
+    99.99
    ],
    [
     "case",
@@ -17679,6 +17564,11 @@
    ],
    [
     "case",
+    "Fractal Design Define 7 Midi-tower PC-behuizing Zwart",
+    229.99
+   ],
+   [
+    "case",
     "Fractal Design Define 7 Nano Mini-tower PC-behuizing Zwart Geluidsdemping",
     114.99
    ],
@@ -17751,6 +17641,11 @@
     "case",
     "Fractal Design FD-C-MES3A-05 Tower PC-behuizing Wit Zijvenster",
     259.0
+   ],
+   [
+    "case",
+    "Fractal Design FD-C-MES3A-06 Tower PC-behuizing Zwart Zijvenster",
+    214.99
    ],
    [
     "case",
@@ -17870,7 +17765,7 @@
    [
     "case",
     "Fractal Design Pop Silent Tower PC-behuizing Zwart",
-    169.99
+    174.99
    ],
    [
     "case",
@@ -18495,7 +18390,7 @@
    [
     "case",
     "Lian Li Lian Li LANCOOL III Midi-Tower - schwarz Midi-tower PC-behuizing Zwart",
-    154.99
+    164.99
    ],
    [
     "case",
@@ -18580,7 +18475,7 @@
    [
     "case",
     "Linkworld 7271-23 Midi-tower PC-behuizing Zwart",
-    73.99
+    67.99
    ],
    [
     "case",
@@ -18660,7 +18555,7 @@
    [
     "case",
     "Phanteks PH-ES524XTG_DBK01 Midi-tower Behuizing, Gaming-behuizing, PC-behuizing Zwart",
-    169.99
+    164.99
    ],
    [
     "case",
@@ -18730,7 +18625,7 @@
    [
     "case",
     "Sharkoon RGB LIT 200 Midi-tower PC-behuizing Zwart",
-    129.99
+    124.99
    ],
    [
     "case",
@@ -18835,7 +18730,7 @@
    [
     "case",
     "Thermaltake CA-1S3-00M1WN-03 Midi-tower PC-behuizing Zwart",
-    69.99
+    65.99
    ],
    [
     "case",
@@ -18880,7 +18775,7 @@
    [
     "case",
     "Thermaltake CAPO X Snow White Full Tower PC-behuizing Wit Zijvenster",
-    189.99
+    184.99
    ],
    [
     "case",
@@ -18915,7 +18810,7 @@
    [
     "case",
     "Thermaltake CTE E550 TG Snow White Midi-tower PC-behuizing Sneeuwwit",
-    114.99
+    104.99
    ],
    [
     "case",
@@ -18935,7 +18830,7 @@
    [
     "case",
     "Thermaltake CTE E660 MX Racing Green Midi-tower PC-behuizing Groen",
-    139.99
+    134.99
    ],
    [
     "case",
@@ -19060,7 +18955,7 @@
    [
     "case",
     "Thermaltake S380 TG ARGB Snow White Midi-tower PC-behuizing Sneeuwwit Zijvenster",
-    109.99
+    104.99
    ],
    [
     "case",
@@ -19095,7 +18990,7 @@
    [
     "case",
     "Thermaltake The Tower 200 Bubble Pink Tower PC-behuizing Roze Zijvenster",
-    99.99
+    89.99
    ],
    [
     "case",
@@ -19110,17 +19005,17 @@
    [
     "case",
     "Thermaltake The Tower 200 Mini-tower PC-behuizing Racing-groen 2 voorgeïnstalleerde ventil",
-    83.99
+    85.99
    ],
    [
     "case",
     "Thermaltake The Tower 200 Mini-tower PC-behuizing Turquoise 2 voorgeïnstalleerde ventilato",
-    87.99
+    81.99
    ],
    [
     "case",
     "Thermaltake The Tower 200 Mini-tower PC-behuizing Wit",
-    87.99
+    81.99
    ],
    [
     "case",
@@ -19140,12 +19035,12 @@
    [
     "case",
     "Thermaltake The Tower 250 Mint Strawberry Mini-tower Gaming-behuizing Munt, Aardbeien",
-    104.99
+    114.99
    ],
    [
     "case",
     "Thermaltake The Tower 250 Snow White Midi-tower Gaming-behuizing Wit",
-    99.99
+    104.99
    ],
    [
     "case",
@@ -19255,7 +19150,7 @@
    [
     "case",
     "Thermaltake View 380 TG ARGB Snow White Midi-tower PC-behuizing Sneeuwwit",
-    129.99
+    134.99
    ],
    [
     "case",
@@ -19265,7 +19160,7 @@
    [
     "case",
     "Thermaltake View 380 XL TG ARGB Bumblebee Midi-tower PC-behuizing Geel",
-    154.99
+    164.99
    ],
    [
     "case",
@@ -19310,7 +19205,7 @@
    [
     "case",
     "XPG VALOR AIR PLUS Midi-tower PC-behuizing Wit 4 voorgeïnstalleerde LED-ventilators",
-    67.99
+    65.99
    ],
    [
     "case",
@@ -19361,16 +19256,6 @@
     "cooler",
     "Alpenföhn Ben Nevis Series Mounting Kit Mounting Kit voor CPU-koeler Intel LGA 1700",
     1.99
-   ],
-   [
-    "cooler",
-    "Alpenföhn Brocken 4 Max ARGB CPU-koellichaam met ventilator AMD AM5, AMD AM4, Intel LGA 17",
-    57.99
-   ],
-   [
-    "cooler",
-    "Alpenföhn Brocken 4 Max CPU-koellichaam met ventilator Intel LGA 1700, Intel LGA 1200, Int",
-    97.99
    ],
    [
     "cooler",
@@ -19440,7 +19325,7 @@
    [
     "cooler",
     "Cooler Master MAP-T6PN-225PK-R1 CPU-koellichaam met ventilator Intel LGA 1150, Intel LGA 1",
-    99.99
+    124.99
    ],
    [
     "cooler",
@@ -19674,12 +19559,12 @@
    ],
    [
     "cooler",
-    "Jonsbo CR-1200 CPU-koellichaam met ventilator AMD AM2, AMD AM2+, AMD AM3, AMD AM3+, AMD AM",
+    "Jonsbo CR-1200 CPU-koellichaam met ventilator",
     12.99
    ],
    [
     "cooler",
-    "Jonsbo CR-1400 CPU-koellichaam met ventilator AMD AM2, AMD AM2+, AMD AM3, AMD AM3+, AMD AM",
+    "Jonsbo CR-1400 CPU-koellichaam met ventilator",
     22.99
    ],
    [
@@ -19769,12 +19654,12 @@
    ],
    [
     "cooler",
-    "Noctua NH-U12A CPU-koellichaam met ventilator",
+    "Noctua NH-U12A CPU-koellichaam met ventilator Intel LGA 1150, Intel LGA 1151, Intel LGA 11",
     139.99
    ],
    [
     "cooler",
-    "Noctua NH-U9S CH.Bk CPU-koellichaam met ventilator",
+    "Noctua NH-U9S CH.Bk CPU-koellichaam met ventilator Intel LGA 1150, Intel LGA 1151, Intel L",
     91.99
    ],
    [
@@ -19790,7 +19675,7 @@
    [
     "cooler",
     "TRYX TURRIS T620 CPU-koellichaam met ventilator Intel 1700, Intel LGA 1851, AMD AM4, AMD A",
-    139.99
+    154.99
    ],
    [
     "cooler",
@@ -19955,7 +19840,7 @@
    [
     "fans",
     "Arctic ACFAN00135A PC-ventilator Zwart (b x h x d) 120 x 25 x 120 mm",
-    18.99
+    19.99
    ],
    [
     "fans",
@@ -20005,7 +19890,7 @@
    [
     "fans",
     "Arctic F12 PC-ventilator Zwart (b x h x d) 120 x 25 x 120 mm",
-    17.99
+    18.99
    ],
    [
     "fans",
@@ -20040,7 +19925,7 @@
    [
     "fans",
     "Arctic P12 PC-ventilator Zwart (b x h x d) 120 x 25 x 120 mm",
-    5.99
+    4.79
    ],
    [
     "fans",
@@ -20285,7 +20170,7 @@
    [
     "fans",
     "BeQuiet Silent Wings 4 PC-ventilator Wit (b x h x d) 120 x 120 x 25 mm",
-    23.99
+    24.99
    ],
    [
     "fans",
@@ -20305,7 +20190,7 @@
    [
     "fans",
     "Cooler Master SickleFlow Edge PC-ventilator Zwart (b x h x d) 122 x 26.5 x 361 mm Incl. LE",
-    57.99
+    53.99
    ],
    [
     "fans",
@@ -20315,12 +20200,12 @@
    [
     "fans",
     "Corsair CO-9050192-WW PC-ventilator Wit (b x h x d) 120 x 25 x 120 mm",
-    16.99
+    17.99
    ],
    [
     "fans",
     "Corsair CO-9050194-WW PC-ventilator Wit (b x h x d) 140 x 25 x 140 mm",
-    20.99
+    19.99
    ],
    [
     "fans",
@@ -20335,7 +20220,7 @@
    [
     "fans",
     "Corsair CO-9051006-WW PC-ventilator Wit Incl. LED-verlichting",
-    199.99
+    219.99
    ],
    [
     "fans",
@@ -20450,7 +20335,7 @@
    [
     "fans",
     "Cougar Unity240-FB PC-ventilator Zwart (b x h x d) 243.6 x 125 x 25 mm Incl. LED-verlichti",
-    25.99
+    22.99
    ],
    [
     "fans",
@@ -20465,7 +20350,7 @@
    [
     "fans",
     "Dell Very High Performance Fan PE R660xs PC-ventilator Zwart",
-    61.99
+    65.99
    ],
    [
     "fans",
@@ -20501,6 +20386,11 @@
     "fans",
     "Fractal Design FD-F-MO1-1202 PC-ventilator Wit (b x h x d) 150 x 50 x 250 mm",
     26.99
+   ],
+   [
+    "fans",
+    "Fractal Design FD-F-MO1-1401 PC-ventilator Zwart (b x h x d) 200 x 50 x 250 mm",
+    30.99
    ],
    [
     "fans",
@@ -20570,7 +20460,7 @@
    [
     "fans",
     "HAVN HAVN H14 PWM Lüfter - 140mm, weiß PC-ventilator Wit (b x h x d) 140 x 30 x 140 mm",
-    23.99
+    22.99
    ],
    [
     "fans",
@@ -21155,7 +21045,7 @@
    [
     "fans",
     "Noctua Noctua NF-F12 industrialPPC-24V-3000 SP IP67 PWM - 120mm PC-ventilator Zwart (b x h",
-    40.99
+    38.99
    ],
    [
     "fans",
@@ -21305,7 +21195,7 @@
    [
     "fans",
     "Phanteks PH-F120M25_G2_DWT01_3P PC-ventilator Meerdere kleuren (b x h x d) 120 x 25 x 120 ",
-    33.99
+    32.99
    ],
    [
     "fans",
@@ -21400,12 +21290,12 @@
    [
     "fans",
     "Simpletek PC-ventilator Zwart, Rood (b x h x d) 92 x 25 x 92 mm",
-    4.29
+    4.79
    ],
    [
     "fans",
     "Thermaltake 3x Riing 12 LED RGB PC-ventilator Zwart (b x h x d) 120 x 120 x 25 mm Incl. LE",
-    40.99
+    48.99
    ],
    [
     "fans",
@@ -21440,7 +21330,7 @@
    [
     "fans",
     "Thermaltake CL-F150-PL14SW-A PC-ventilator Zwart, Transparant, RGB (b x h x d) 140 x 140 x",
-    35.99
+    32.99
    ],
    [
     "fans",
@@ -21455,7 +21345,7 @@
    [
     "fans",
     "Thermaltake CL-F154-PL14SW-A PC-ventilator Wit, Transparant, RGB (b x h x d) 140 x 140 x 2",
-    32.99
+    33.99
    ],
    [
     "fans",
@@ -21475,7 +21365,7 @@
    [
     "fans",
     "Thermaltake CT120 ARGB Sync PC Cooling Fan Hydrangea Blue 2 Pack/ PC-ventilator Blauw (b x",
-    32.99
+    29.99
    ],
    [
     "fans",
@@ -21490,17 +21380,17 @@
    [
     "fans",
     "Thermaltake CT120 EX ARGB Sync PC Cooling Fan Gravel Sand 3 Pack PC-ventilator Bruin (b x ",
-    67.99
+    65.99
    ],
    [
     "fans",
     "Thermaltake CT120 EX ARGB Sync PC Cooling Fan Hydrangea Blue 3 Fan Pack PC-ventilator Blau",
-    65.99
+    67.99
    ],
    [
     "fans",
     "Thermaltake CT120 EX ARGB Sync PC Cooling Fan Matcha Green 3 Fan Pack PC-ventilator Meerde",
-    65.99
+    67.99
    ],
    [
     "fans",
@@ -21510,12 +21400,12 @@
    [
     "fans",
     "Thermaltake CT120 EX ARGB Sync PC Cooling Fan Racing Green 3 Pack PC-ventilator Groen (b x",
-    59.99
+    67.99
    ],
    [
     "fans",
     "Thermaltake CT120 EX ARGB Sync PC Cooling Fan White 3 Fan Pack PC-ventilator Wit (b x h x ",
-    59.99
+    61.99
    ],
    [
     "fans",
@@ -21535,7 +21425,7 @@
    [
     "fans",
     "Thermaltake CT120 EX Reverse ARGB Sync PC Cooling Fan 3 Fan Pack PC-ventilator Zwart (b x ",
-    57.99
+    59.99
    ],
    [
     "fans",
@@ -21545,7 +21435,7 @@
    [
     "fans",
     "Thermaltake CT120 EX Reverse ARGB Sync PC Cooling Fan Gravel Sand 3 Pack PC-ventilator Zan",
-    67.99
+    59.99
    ],
    [
     "fans",
@@ -21600,7 +21490,7 @@
    [
     "fans",
     "Thermaltake CT140 ARGB Sync PC Cooling Fan Matcha Green 2 Pack PC-ventilator Meerdere kleu",
-    34.99
+    35.99
    ],
    [
     "fans",
@@ -21635,7 +21525,7 @@
    [
     "fans",
     "Thermaltake CT140 EX ARGB Sync PC Cooling Fan White 3 Fan Pack PC-ventilator Wit (b x h x ",
-    65.99
+    67.99
    ],
    [
     "fans",
@@ -21755,7 +21645,7 @@
    [
     "fans",
     "Thermaltake Riing Trio 12 RGB Radiator Fan White TT Premium Edition PC-ventilator Wit (b x",
-    97.99
+    91.99
    ],
    [
     "fans",
@@ -21770,12 +21660,12 @@
    [
     "fans",
     "Thermaltake SWAFAN EX12 ARGB PC-ventilator Wit (b x h x d) 120 x 25 x 120 mm Incl. LED-ver",
-    93.99
+    104.99
    ],
    [
     "fans",
     "Thermaltake SWAFAN EX14 ARGB Premium Edition PC-ventilator Zwart (b x h x d) 140 x 140 x 2",
-    99.99
+    91.99
    ],
    [
     "fans",
@@ -21800,7 +21690,7 @@
    [
     "fans",
     "Thermaltake TOUGHFAN 12 PC-ventilator Zwart",
-    34.99
+    30.99
    ],
    [
     "fans",
@@ -21815,7 +21705,7 @@
    [
     "fans",
     "Thermaltake TOUGHFAN EX14 Pro PC-ventilator Zwart",
-    93.99
+    89.99
    ],
    [
     "fans",
@@ -21850,7 +21740,7 @@
    [
     "fans",
     "Xilence XF064 PC-ventilator Grijs (b x h x d) 120 x 150 x 200 mm",
-    5.99
+    6.49
    ],
    [
     "fans",
@@ -21925,7 +21815,7 @@
    [
     "fans",
     "Xilence XPF80.R PC-ventilator Meerdere kleuren (b x h x d) 80 x 25 x 80 mm",
-    2.99
+    2.49
    ],
    [
     "fans",
@@ -21939,17 +21829,17 @@
    ],
    [
     "gpu",
+    "Asus Nvidia GeForce GT1030 Videokaart 2 GB GDDR5-RAM PCIe HDMI, DVI Passieve koeling",
+    129.99
+   ],
+   [
+    "gpu",
     "Asus Nvidia GeForce GT1030 Videokaart 2 GB GDDR5-RAM PCIe HDMI, DisplayPort Low Profile",
     129.99
    ],
    [
     "gpu",
-    "Asus Videokaart Nvidia GeForce GT1030 2 GB GDDR5-RAM PCIe HDMI, DVI Passieve koeling",
-    129.99
-   ],
-   [
-    "gpu",
-    "Asus Videokaart Nvidia GeForce GT730 2 GB GDDR5-RAM PCIe x1 HDMI Passieve koeling",
+    "Asus Videokaart Nvidia GeForce GT730 2 GB GDDR5-RAM 4 x HDMI Passieve koeling PCIe x1",
     114.99
    ],
    [
@@ -21960,7 +21850,7 @@
    [
     "gpu",
     "Lenovo Nvidia RTX™ A400 Videokaart 4 GB GDDR6-RAM PCIe x8 Mini-DisplayPort",
-    229.99
+    219.99
    ],
    [
     "gpu",
@@ -21969,7 +21859,7 @@
    ],
    [
     "gpu",
-    "MSI Nvidia GeForce RTX 3050 Videokaart GeForce RTX 3050 6 GB HDMI, DisplayPort",
+    "MSI Nvidia GeForce RTX 3050 Videokaart GeForce RTX 3050 6 GB GDDR6-RAM PCIe x8 HDMI, Displ",
     395.0
    ],
    [
@@ -22004,12 +21894,12 @@
    ],
    [
     "keyboard",
-    "Digitus DS-72000IT Kabelgebonden KVM-toetsenbord QWERTY, Italiaans Zwart",
+    "Digitus DS-72000IT KVM-toetsenbord Kabelgebonden QWERTY, Italiaans Zwart",
     36.99
    ],
    [
     "keyboard",
-    "Digitus DS-72000TR Kabelgebonden KVM-toetsenbord Turks Zwart",
+    "Digitus DS-72000TR KVM-toetsenbord Zwart Turks",
     34.99
    ],
    [
@@ -22060,12 +21950,12 @@
    [
     "keyboard",
     "Lenovo Set met toetsenbord en muis Draadloos QWERTZ, Duits Zwart Oplaadbaar",
-    81.99
+    83.99
    ],
    [
     "keyboard",
     "Logitech Wireless Combo MK345 - US-INTL-Layout Muis, Set met toetsenbord en muis, Toetsenb",
-    42.99
+    40.99
    ],
    [
     "keyboard",
@@ -22080,7 +21970,7 @@
    [
     "keyboard",
     "Matias FK318CS Aluminum Wired Keyboard for Mac Toetsenbord USB QWERTY, US-Engels, Mac Zilv",
-    67.99
+    79.99
    ],
    [
     "keyboard",
@@ -22119,7 +22009,7 @@
    ],
    [
     "keyboard",
-    "R-GO Tools Split USB Toetsenbord QWERTY, Engels Zwart Ergonomisch",
+    "R-GO Tools Split Toetsenbord USB QWERTY, Engels Zwart Ergonomisch",
     119.99
    ],
    [
@@ -22150,7 +22040,7 @@
    [
     "keyboard",
     "Surefire Gaming KingPin X1 Gaming-toetsenbord Kabelgebonden, USB QWERTY, US-Engels Zwart V",
-    19.99
+    20.99
    ],
    [
     "mobo",
@@ -22429,6 +22319,11 @@
    ],
    [
     "mobo",
+    "Asus ASUS ROG CROSSHAIR X870E HERO (AM5) (D) Moederbord Socket AMD AM5 Vormfactor ATX Moed",
+    675.0
+   ],
+   [
+    "mobo",
     "Asus ASUS ROG STRIX X870-A Gaming WIFI (AM5) Moederbord Socket AMD AM5 Vormfactor ATX Moed",
     469.0
    ],
@@ -22445,7 +22340,7 @@
    [
     "mobo",
     "Asus MB PRIME B850-PLUS WIFI Moederbord Socket AMD AM5 Vormfactor ATX Moederbord chipset A",
-    289.0
+    305.0
    ],
    [
     "mobo",
@@ -22790,7 +22685,7 @@
    [
     "mobo",
     "BioStar B650MS2-E (AM5) (D) Moederbord Socket AMD AM5 Vormfactor Micro-ATX Moederbord chip",
-    104.99
+    97.99
    ],
    [
     "mobo",
@@ -22874,11 +22769,6 @@
    ],
    [
     "mobo",
-    "Gigabyte B850 A ELITE WF7 Moederbord Socket AMD AM5 Vormfactor ATX Moederbord chipset AMD®",
-    234.99
-   ],
-   [
-    "mobo",
     "Gigabyte B850 A STEALTH ICE Moederbord Socket AMD AM5 Vormfactor ATX Moederbord chipset AM",
     369.0
    ],
@@ -22916,11 +22806,6 @@
     "mobo",
     "Gigabyte B860M A ELT WF6E ICE LGA1851 MB Moederbord Socket Intel LGA 1851 Vormfactor Micro",
     209.99
-   ],
-   [
-    "mobo",
-    "Gigabyte B860M D3W Moederbord Socket Intel LGA 1851 Vormfactor Micro-ATX Moederbord chipse",
-    124.99
    ],
    [
     "mobo",
@@ -22984,18 +22869,8 @@
    ],
    [
     "mobo",
-    "Gigabyte X870 A ELITE WF7 ICE AM5 ATX MB Moederbord Socket AMD AM5 Vormfactor ATX Moederbo",
-    289.0
-   ],
-   [
-    "mobo",
     "Gigabyte X870 Moederbord Socket AMD AM5 Vormfactor ATX Moederbord chipset AMD® X870",
     249.99
-   ],
-   [
-    "mobo",
-    "Gigabyte X870 Moederbord Socket AMD AM5 Vormfactor ATX Moederbord chipset AMD® X870",
-    269.0
    ],
    [
     "mobo",
@@ -23040,7 +22915,7 @@
    [
     "mobo",
     "Gigabyte Z890 AORUS TACHYON ICE Moederbord Socket Intel LGA 1851 Vormfactor ATX Moederbord",
-    665.0
+    679.0
    ],
    [
     "mobo",
@@ -23279,11 +23154,6 @@
    ],
    [
     "monitor",
-    "ASRock CL25FFB Gaming monitor Energielabel E (A - G) 62.2 cm (24.5 inch) 1920 x 1080 Pixel",
-    89.99
-   ],
-   [
-    "monitor",
     "ASRock CL27FFB Gaming monitor Energielabel E (A - G) 68.6 cm (27 inch) 1920 x 1080 Pixel 1",
     114.99
    ],
@@ -23340,7 +23210,7 @@
    [
     "monitor",
     "Acer Acer KA242YP6b 23,8 60,0cm 16:9 144H LCD-monitor Energielabel D (A - G) 60.5 cm (23.8",
-    99.99
+    97.99
    ],
    [
     "monitor",
@@ -23395,7 +23265,7 @@
    [
     "monitor",
     "Acer B248YEb LCD-monitor Energielabel E (A - G) 61 cm (24 inch) 1920 x 1080 Pixel 16:9 4 m",
-    329.0
+    335.0
    ],
    [
     "monitor",
@@ -23451,11 +23321,6 @@
     "monitor",
     "Acer B327QKB1b LCD-monitor Energielabel D (A - G) 80 cm (31.5 inch) 3840 x 2160 Pixel 16:9",
     365.0
-   ],
-   [
-    "monitor",
-    "Acer CB322QUEs LCD-monitor Energielabel C (A - G) 80 cm (31.5 inch) 2560 x 1440 Pixel 16:9",
-    275.0
    ],
    [
     "monitor",
@@ -23539,13 +23404,13 @@
    ],
    [
     "monitor",
-    "Alienware Alienware AW2725DF monitor per computer 67.8 cm (26.7 ) 2560 x 1440 pixel Quad H",
-    719.0
+    "Alienware Alienware AW2725DM Monitor PC 68.6 cm (27) 2560 x 1440 Pixel Wide Quad HD LCD Bl",
+    239.99
    ],
    [
     "monitor",
-    "Alienware Alienware AW2725DM Monitor PC 68.6 cm (27) 2560 x 1440 Pixel Wide Quad HD LCD Bl",
-    234.99
+    "Alienware Dell Game-AW2725DF Alienware 27 AW2725DF QD OLED Monitor gaming (210-BLHH) 27 Ga",
+    719.0
    ],
    [
     "monitor",
@@ -23565,7 +23430,7 @@
    [
     "monitor",
     "Alogic EDGE 40 Ultrawide Monitor Space LCD-monitor Energielabel F (A - G) 101.6 cm (40 inc",
-    1485.0
+    1365.0
    ],
    [
     "monitor",
@@ -23649,6 +23514,11 @@
    ],
    [
     "monitor",
+    "Asus Business VA24DQFS LCD-monitor Energielabel C (A - G) 60.5 cm (23.8 inch) 1920 x 1080 ",
+    189.99
+   ],
+   [
+    "monitor",
     "Asus Business VA27AQ LCD-monitor Energielabel C (A - G) 68.6 cm (27 inch) 2560 x 1440 Pixe",
     149.99
    ],
@@ -23704,7 +23574,7 @@
    ],
    [
     "monitor",
-    "Asus MB16ACV LED-monitor 39.6 cm (15.6 inch) Energielabel B (A - G) 1920 x 1080 Pixel Full",
+    "Asus MB16ACV LED-monitor Energielabel B (A - G) 39.6 cm (15.6 inch) 1920 x 1080 Pixel 16:9",
     214.99
    ],
    [
@@ -23714,7 +23584,7 @@
    ],
    [
     "monitor",
-    "Asus MB16AHP LED-monitor 39.6 cm (15.6 inch) Energielabel F (A - G) 1920 x 1080 Pixel Full",
+    "Asus MB16AHP LED-monitor Energielabel F (A - G) 39.6 cm (15.6 inch) 1920 x 1080 Pixel 16:9",
     365.0
    ],
    [
@@ -23725,7 +23595,7 @@
    [
     "monitor",
     "Asus PA248CRV ProArt LED-monitor Energielabel D (A - G) 61.2 cm (24.1 inch) 1920 x 1200 Pi",
-    425.0
+    415.0
    ],
    [
     "monitor",
@@ -23799,11 +23669,6 @@
    ],
    [
     "monitor",
-    "Asus ROG Strix XG32WCMS Gaming monitor Energielabel F (A - G) 80 cm (31.5 inch) 2560 x 144",
-    539.0
-   ],
-   [
-    "monitor",
     "Asus TUF Gaming Gaming monitor Energielabel E (A - G) 86.4 cm (34 inch) 3440 x 1440 Pixel ",
     395.0
    ],
@@ -23869,8 +23734,8 @@
    ],
    [
     "monitor",
-    "Asus XG49VQ Gaming monitor 124.5 cm (49 inch) Energielabel G (A - G) 3840 x 1080 Pixel DFH",
-    909.0
+    "Asus XG49VQ Gaming monitor Energielabel G (A - G) 124.5 cm (49 inch) 3840 x 1080 Pixel 32:",
+    939.0
    ],
    [
     "monitor",
@@ -23955,7 +23820,7 @@
    [
     "monitor",
     "BenQ ZOWIE XL2566X+ Gaming monitor Energielabel E (A - G) 61.2 cm (24.1 inch) 1920 x 1080 ",
-    859.0
+    855.0
    ],
    [
     "monitor",
@@ -23974,7 +23839,7 @@
    ],
    [
     "monitor",
-    "Dell E2426HB LED-monitor Energielabel D (A - G) 61 cm (24 inch) 1920 x 1080 Pixel 16:9 8 m",
+    "Dell Dell Monitor 238 Led Ips 16:9 Fhd 8Ms 300 Cdm Pivot Webcam Dp/Hdmi Multimediale LED-m",
     219.99
    ],
    [
@@ -23984,7 +23849,7 @@
    ],
    [
     "monitor",
-    "Dell P1917S LCD-monitor 48.3 cm (19 inch) Energielabel D (A - G) 1280 x 1024 Pixel SXGA 8 ",
+    "Dell P1917S LCD-monitor Energielabel D (A - G) 48.3 cm (19 inch) 1280 x 1024 Pixel 5:4 8 m",
     229.99
    ],
    [
@@ -24030,7 +23895,7 @@
    [
     "monitor",
     "Dell P2723QE Professional LED-monitor Energielabel F (A - G) 68.6 cm (27 inch) 3840 x 2160",
-    405.0
+    379.0
    ],
    [
     "monitor",
@@ -24071,11 +23936,6 @@
     "monitor",
     "Dell Plus LCD-monitor Energielabel F (A - G) 86.4 cm (34 inch) 3440 x 1440 Pixel 21:9 5 ms",
     435.0
-   ],
-   [
-    "monitor",
-    "Dell Pro E2225HSM LCD-monitor Energielabel D (A - G) 54.6 cm (21.5 inch) 1920 x 1080 Pixel",
-    97.99
    ],
    [
     "monitor",
@@ -24161,11 +24021,6 @@
     "monitor",
     "Dell U2724DE UltraSharp LED-monitor Energielabel F (A - G) 68.6 cm (27 inch) 2560 x 1440 P",
     495.0
-   ],
-   [
-    "monitor",
-    "Dell U3225QE LED-monitor Energielabel F (A - G) 80 cm (31.5 inch) 3840 x 2160 Pixel 16:9 8",
-    969.0
    ],
    [
     "monitor",
@@ -24260,7 +24115,7 @@
    [
     "monitor",
     "HP 524pm Series 5 Pro LCD-monitor Energielabel D (A - G) 61 cm (24 inch) 1920 x 1080 Pixel",
-    395.0
+    389.0
    ],
    [
     "monitor",
@@ -24344,18 +24199,13 @@
    ],
    [
     "monitor",
-    "Hannspree HO165PTB LCD-monitor 39.6 cm (15.6 inch) Energielabel C (A - G) 1920 x 1080 Pixe",
+    "Hannspree HO165PTB LCD-monitor Energielabel C (A - G) 39.6 cm (15.6 inch) 1920 x 1080 Pixe",
     365.0
    ],
    [
     "monitor",
     "Iiyama 27 IPS Gaming, G-Master Black Hawk, Fre Gaming monitor Energielabel D (A - G) 68.6 ",
     174.99
-   ],
-   [
-    "monitor",
-    "Iiyama G-MASTER Gaming monitor Energielabel C (A - G) 68.6 cm (27 inch) 1920 x 1080 Pixel ",
-    134.99
    ],
    [
     "monitor",
@@ -24574,7 +24424,7 @@
    ],
    [
     "monitor",
-    "Iiyama ProLite TF1634MC-B8X LED-monitor 39.6 cm (15.6 inch) Energielabel F (A - G) 1920 x ",
+    "Iiyama ProLite TF1634MC-B8X LED-monitor Energielabel F (A - G) 39.6 cm (15.6 inch) 1920 x ",
     575.0
    ],
    [
@@ -24584,7 +24434,7 @@
    ],
    [
     "monitor",
-    "Iiyama ProLite TF2738MSC-B2 LCD-monitor 68.6 cm (27 inch) Energielabel F (A - G) 1920 x 10",
+    "Iiyama ProLite TF2738MSC-B2 LCD-monitor Energielabel F (A - G) 68.6 cm (27 inch) 1920 x 10",
     655.0
    ],
    [
@@ -24641,6 +24491,11 @@
     "monitor",
     "Iiyama ProLite XUB2792UHSU-B6 LED-monitor Energielabel F (A - G) 68.6 cm (27 inch) 3840 x ",
     345.0
+   ],
+   [
+    "monitor",
+    "Iiyama ProLite XUB3293UHSN-B5 LED-monitor Energielabel G (A - G) 80 cm (31.5 inch) 3840 x ",
+    475.0
    ],
    [
     "monitor",
@@ -24745,7 +24600,7 @@
    [
     "monitor",
     "LG Electronics 39GS95QE-B Gaming monitor Energielabel F (A - G) 86.4 cm (34 inch) 21:9 0.0",
-    1269.0
+    1265.0
    ],
    [
     "monitor",
@@ -24760,12 +24615,12 @@
    [
     "monitor",
     "LG Electronics UltraGear 27GS95QX-B LED-monitor Energielabel F (A - G) 67.3 cm (26.5 inch)",
-    585.0
+    575.0
    ],
    [
     "monitor",
     "Lenovo Lenovo ThinkVision T27Q-40 (27)2K QHD LED-monitor Energielabel D (A - G) 68.6 cm (2",
-    279.0
+    295.0
    ],
    [
     "monitor",
@@ -24810,7 +24665,7 @@
    [
     "monitor",
     "Lenovo ThinkVision T24d-30 LED-monitor Energielabel D (A - G) 61 cm (24 inch) 1920 x 1200 ",
-    204.99
+    214.99
    ],
    [
     "monitor",
@@ -24821,11 +24676,6 @@
     "monitor",
     "Lenovo ThinkVision T27QD-4v LCD-monitor Energielabel F (A - G) 68.6 cm (27 inch) 2560 x 14",
     525.0
-   ],
-   [
-    "monitor",
-    "MSI 9S6-3CE01M-015 Gaming monitor Energielabel E (A - G) 68.6 cm (27 inch) 1920 x 1080 Pix",
-    385.0
    ],
    [
     "monitor",
@@ -24850,7 +24700,7 @@
    [
     "monitor",
     "MSI MAG 274CQFDE Gaming monitor Energielabel F (A - G) 68.6 cm (27 inch) 2560 x 1440 Pixel",
-    289.0
+    295.0
    ],
    [
     "monitor",
@@ -24860,7 +24710,7 @@
    [
     "monitor",
     "MSI MAG 274QFDE X24 Gaming monitor Energielabel F (A - G) 68.6 cm (27 inch) 2560 x 1440 Pi",
-    309.0
+    315.0
    ],
    [
     "monitor",
@@ -24920,7 +24770,7 @@
    [
     "monitor",
     "MSI PRO MP245PG LCD-monitor Energielabel E (A - G) 60.5 cm (23.8 inch) 1920 x 1080 Pixel 1",
-    93.99
+    91.99
    ],
    [
     "monitor",
@@ -24935,7 +24785,7 @@
    [
     "monitor",
     "MSI PRO MP275QDE LCD-monitor Energielabel F (A - G) 68.6 cm (27 inch) 2560 x 1440 Pixel 16",
-    184.99
+    174.99
    ],
    [
     "monitor",
@@ -25034,6 +24884,11 @@
    ],
    [
     "monitor",
+    "Philips 34E1C5600HE/00 LED-monitor Energielabel G (A - G) 86.4 cm (34 inch) 3440 x 1440 Pi",
+    375.0
+   ],
+   [
+    "monitor",
     "Philips Monitore 243S1/00 LED-monitor Energielabel D (A - G) 60.5 cm (23.8 inch) 1920 x 10",
     209.99
    ],
@@ -25050,7 +24905,7 @@
    [
     "monitor",
     "Philips Monitore 273S1/00 LED-monitor Energielabel E (A - G) 68.6 cm (27 inch) 1920 x 1080",
-    265.0
+    255.0
    ],
    [
     "monitor",
@@ -25134,6 +24989,11 @@
    ],
    [
     "monitor",
+    "Samsung Odyssey Ark S55CG970NU Smart Monitor Energielabel G (A - G) 139.7 cm (55 inch) 384",
+    2189.0
+   ],
+   [
+    "monitor",
     "Samsung Odyssey G5 LS32CG554EU Gaming monitor Energielabel G (A - G) 81.3 cm (32 inch) 256",
     255.0
    ],
@@ -25170,7 +25030,7 @@
    [
     "monitor",
     "Samsung S32FM801UU LED-monitor Energielabel F (A - G) 81.3 cm (32 inch) 3840 x 2160 Pixel ",
-    705.0
+    655.0
    ],
    [
     "monitor",
@@ -25185,7 +25045,7 @@
    [
     "monitor",
     "Samsung ViewFinity S6 LS27D600UAU LCD-monitor Energielabel E (A - G) 68.6 cm (27 inch) 256",
-    249.99
+    255.0
    ],
    [
     "monitor",
@@ -25315,7 +25175,7 @@
    [
     "monitor",
     "Viewsonic VA3208-4K-HD LED-monitor Energielabel F (A - G) 81.3 cm (32 inch) 3840 x 2160 Pi",
-    345.0
+    349.0
    ],
    [
     "monitor",
@@ -25419,8 +25279,8 @@
    ],
    [
     "monitor",
-    "Viewsonic VX3276-MHD-3 LED-monitor 80 cm (31.5 inch) Energielabel G (A - G) 1920 x 1080 Pi",
-    214.99
+    "Viewsonic VX3276-MHD-3 LED-monitor Energielabel G (A - G) 80 cm (31.5 inch) 1920 x 1080 Pi",
+    219.99
    ],
    [
     "monitor",
@@ -25610,7 +25470,7 @@
    [
     "mouse",
     "CHERRY MC 1000 Muis USB Optisch Zwart 3 Toetsen 1200 dpi",
-    8.49
+    7.49
    ],
    [
     "mouse",
@@ -25639,18 +25499,13 @@
    ],
    [
     "mouse",
-    "Cherry XTRFY M64 Wireless, Black Muis Radiografisch Optisch 5 Toetsen",
-    67.99
-   ],
-   [
-    "mouse",
     "Cherry XTRFY M64 Wireless, Blue Muis Radiografisch Optisch 5 Toetsen",
     87.99
    ],
    [
     "mouse",
     "Cherry XTRFY M68 Wireless, White Muis Radiografisch 5 Toetsen",
-    32.99
+    30.99
    ],
    [
     "mouse",
@@ -25705,7 +25560,7 @@
    [
     "mouse",
     "Contour Design RollerMouse RED Max + Armauflage Muis USB Zwart, Zilver 6 Toetsen 2800 dpi ",
-    545.0
+    565.0
    ],
    [
     "mouse",
@@ -25735,7 +25590,7 @@
    [
     "mouse",
     "Contour Design UniMouse Bluetooth Muis Bluetooth Optisch Zwart 7 Toetsen 800 dpi, 1000 dpi",
-    109.99
+    104.99
    ],
    [
     "mouse",
@@ -25765,7 +25620,7 @@
    [
     "mouse",
     "Dell MS116 Muis USB Optisch Zwart 2 Toetsen 1000 dpi Geïntegreerd scrollwiel, Muisknoppen",
-    12.99
+    11.99
    ],
    [
     "mouse",
@@ -25884,8 +25739,8 @@
    ],
    [
     "mouse",
-    "Evoluent D Small Ergonomische muis USB Laser Meerdere kleuren 6 Toetsen 2400 dpi Ergonomis",
-    109.99
+    "Evoluent D Small Ergonomische muis USB Maat: S Laser Meerdere kleuren 6 Toetsen 2400 dpi E",
+    114.99
    ],
    [
     "mouse",
@@ -25900,7 +25755,7 @@
    [
     "mouse",
     "Evoluent Vertical Mouse 4 VM4R Ergonomische muis USB Optisch Zwart, Zilver 6 Toetsen 2800 ",
-    93.99
+    91.99
    ],
    [
     "mouse",
@@ -25920,7 +25775,7 @@
    [
     "mouse",
     "Evoluent VerticalMouse 3 Ergonomische muis USB Optisch Zwart, Zilver 5 Toetsen 2600 dpi Er",
-    71.99
+    73.99
    ],
    [
     "mouse",
@@ -25940,7 +25795,7 @@
    [
     "mouse",
     "HP 100 Muis Kabelgebonden Optisch Zwart 3 Toetsen 1600 dpi",
-    9.49
+    9.99
    ],
    [
     "mouse",
@@ -26049,13 +25904,28 @@
    ],
    [
     "mouse",
+    "Hama AMW-200 Muis Radiografisch Optisch Antraciet, Zwart 3 Toetsen 1600 dpi Geïntegreerd s",
+    6.49
+   ],
+   [
+    "mouse",
     "Hama CM-200 Muis Kabelgebonden Optisch Zwart 4 Toetsen 1600 dpi",
     6.99
    ],
    [
     "mouse",
+    "Hama Canosa V2 Muis Bluetooth Optisch Antraciet 3 Toetsen 800 dpi, 1200 dpi, 1600 dpi Gelu",
+    15.99
+   ],
+   [
+    "mouse",
+    "Hama EMW-500L Ergonomische muis Radiografisch Optisch Zwart 6 Toetsen 1800 dpi Ergonomisch",
+    29.99
+   ],
+   [
+    "mouse",
     "Hama EWM-500R Muis Draadloos Optisch Zwart 7 Toetsen 1800 dpi Ergonomisch",
-    21.99
+    20.99
    ],
    [
     "mouse",
@@ -26064,33 +25934,18 @@
    ],
    [
     "mouse",
-    "Hama Ergonomische muis Radiografisch Optisch Zwart 6 Toetsen 1800 dpi Ergonomisch",
-    29.99
+    "Hama MC-200 Muis USB Optisch Zwart 3 Toetsen 1200 dpi Geïntegreerd scrollwiel",
+    6.99
    ],
    [
     "mouse",
-    "Hama Ergonomische muis Radiografisch Optisch Zwart 6 Toetsen 2400 dpi Ergonomisch",
+    "Hama MW-600 Ergonomische muis Radiografisch Optisch Zwart 6 Toetsen 2400 dpi Ergonomisch",
     25.99
    ],
    [
     "mouse",
-    "Hama Muis Bluetooth Optisch Antraciet 3 Toetsen 800 dpi, 1200 dpi, 1600 dpi Geluidsarme to",
-    15.99
-   ],
-   [
-    "mouse",
-    "Hama Muis Bluetooth, Radiografisch Optisch Zwart 6 Toetsen 2400 dpi Geïntegreerd scrollwie",
-    24.99
-   ],
-   [
-    "mouse",
-    "Hama Muis Radiografisch Optisch Antraciet, Zwart 3 Toetsen 1600 dpi Geïntegreerd scrollwie",
-    6.49
-   ],
-   [
-    "mouse",
-    "Hama Muis USB Optisch Zwart 3 Toetsen 1200 dpi Geïntegreerd scrollwiel",
-    6.49
+    "Hama MW-650 Muis Bluetooth, Radiografisch Optisch Zwart 6 Toetsen 2400 dpi Geïntegreerd sc",
+    21.99
    ],
    [
     "mouse",
@@ -26224,11 +26079,6 @@
    ],
    [
     "mouse",
-    "Kensington Muis Zwart 6 Toetsen",
-    51.99
-   ],
-   [
-    "mouse",
     "Kensington Orbit - trackball - draadloos - draadloze ontvanger (USB)",
     83.99
    ],
@@ -26280,12 +26130,12 @@
    [
     "mouse",
     "Lenovo Legion M600 Gaming-muis Draadloos, Kabelgebonden Optisch Zwart 8 Toetsen 16000 dpi ",
-    46.99
+    43.99
    ],
    [
     "mouse",
     "Lenovo Legion M600s Muis Kabelgebonden, Draadloos Optisch Grijs 6 Toetsen 19000 dpi Verlic",
-    49.99
+    43.99
    ],
    [
     "mouse",
@@ -26400,7 +26250,7 @@
    [
     "mouse",
     "Logitech 910-002225 Muis Optisch Meerdere kleuren 2 Toetsen",
-    19.99
+    14.99
    ],
    [
     "mouse",
@@ -26425,12 +26275,12 @@
    [
     "mouse",
     "Logitech 910-007511 Muis Kabelgebonden Optisch Grafiet 4 Toetsen 4000 dpi Geïntegreerd scr",
-    32.99
+    31.99
    ],
    [
     "mouse",
     "Logitech B100 Muis USB Optisch Wit 3 Toetsen 800 dpi Geïntegreerd scrollwiel",
-    6.99
+    6.49
    ],
    [
     "mouse",
@@ -26480,7 +26330,7 @@
    [
     "mouse",
     "Logitech G305 Lightspeed Gaming-muis Bluetooth Optisch Lila 6 Toetsen 12000 dpi Verlicht, ",
-    61.99
+    59.99
    ],
    [
     "mouse",
@@ -26505,7 +26355,7 @@
    [
     "mouse",
     "Logitech Gaming G402 Hyperion Fury Gaming-muis USB Optisch Zwart 8 Toetsen 4000 dpi Muiskn",
-    49.99
+    47.99
    ],
    [
     "mouse",
@@ -26525,7 +26375,7 @@
    [
     "mouse",
     "Logitech Lift Left Vertical Ergonomic Mouse Ergonomische muis Bluetooth, Radiografisch Opt",
-    61.99
+    63.99
    ],
    [
     "mouse",
@@ -26630,7 +26480,7 @@
    [
     "mouse",
     "Logitech M220 Silent Muis Radiografisch Optisch Zwart 3 Toetsen 1000 dpi Geïntegreerd scro",
-    13.99
+    14.99
    ],
    [
     "mouse",
@@ -26690,7 +26540,7 @@
    [
     "mouse",
     "Logitech MX Anywhere 3S Muis Radiografisch Optisch Grafiet 6 Toetsen 8000 dpi Oplaadbaar",
-    79.99
+    81.99
    ],
    [
     "mouse",
@@ -26725,7 +26575,7 @@
    [
     "mouse",
     "Logitech Pebble 2 Combo Set met toetsenbord en muis Draadloos Optisch Wit 3 Toetsen",
-    63.99
+    65.99
    ],
    [
     "mouse",
@@ -26749,27 +26599,27 @@
    ],
    [
     "mouse",
-    "Logitech Signature M650 L Muis Radiografisch, Bluetooth Optisch Graphite 5 Toetsen 4000 dp",
+    "Logitech Signature M650 L Muis Radiografisch, Bluetooth Maat: L Optisch Graphite 5 Toetsen",
     32.99
    ],
    [
     "mouse",
-    "Logitech Signature M650 L Muis Radiografisch, Bluetooth Optisch Wit 5 Toetsen 4000 dpi Erg",
+    "Logitech Signature M650 L Muis Radiografisch, Bluetooth Maat: L Optisch Wit 5 Toetsen 4000",
     40.99
    ],
    [
     "mouse",
-    "Logitech Signature M650 L left Muis Radiografisch, Bluetooth Optisch Graphite 5 Toetsen 40",
+    "Logitech Signature M650 L left Muis Radiografisch, Bluetooth Maat: L Optisch Graphite 5 To",
     37.99
    ],
    [
     "mouse",
-    "Logitech Signature M650 Muis Radiografisch, Bluetooth Optisch Graphite 5 Toetsen 4000 dpi ",
+    "Logitech Signature M650 Muis Radiografisch, Bluetooth Maat: M Optisch Graphite 5 Toetsen 4",
     31.99
    ],
    [
     "mouse",
-    "Logitech Signature M650 Muis Radiografisch, Bluetooth Optisch Wit 5 Toetsen 4000 dpi",
+    "Logitech Signature M650 Muis Radiografisch, Bluetooth Maat: M Optisch Wit 5 Toetsen 4000 d",
     37.99
    ],
    [
@@ -26810,7 +26660,7 @@
    [
     "mouse",
     "Microsoft Surface Arc Mouse Muis Bluetooth Optisch Platina-grijs 2 Toetsen 1000 dpi Vouwba",
-    79.99
+    77.99
    ],
    [
     "mouse",
@@ -26969,7 +26819,7 @@
    ],
    [
     "mouse",
-    "R-GO Tools HE (RGOHELAWL) Ergonomische muis Radiografisch Optisch Zwart/zilver 5 Toetsen 2",
+    "R-GO Tools HE (RGOHELAWL) Ergonomische muis Radiografisch Maat: L Optisch Zwart/zilver 5 T",
     104.99
    ],
    [
@@ -26984,7 +26834,7 @@
    ],
    [
     "mouse",
-    "R-GO Tools RGOHELA Ergonomische muis USB Optisch Zwart, Zilver 4 Toetsen 3500 dpi Ergonomi",
+    "R-GO Tools RGOHELA Ergonomische muis USB Maat: L Optisch Zwart, Zilver 4 Toetsen 3500 dpi ",
     75.99
    ],
    [
@@ -27019,11 +26869,6 @@
    ],
    [
     "mouse",
-    "RAZER Deathadder V2 X HyperSpeed Ergonomische gaming-muis Bluetooth, Radiografisch Optisch",
-    67.99
-   ],
-   [
-    "mouse",
     "RAZER Naga V2 HyperSpeed Ergonomische gaming-muis Bluetooth, Radiografisch Optisch Zwart 2",
     95.99
    ],
@@ -27040,7 +26885,7 @@
    [
     "mouse",
     "Rapoo EV250 Muis Draadloos Zwart 3 Toetsen 1600 dpi Ergonomisch",
-    18.99
+    20.99
    ],
    [
     "mouse",
@@ -27135,17 +26980,17 @@
    [
     "mouse",
     "Samsung EJ-M3400 Muis Bluetooth Optisch Zwart 5 Toetsen 1000 dpi Ergonomisch",
-    43.99
+    42.99
    ],
    [
     "mouse",
     "Sandberg SANDBERG Muis USB Optisch Meerdere kleuren 6 Toetsen 2400 dpi Geïntegreerd scroll",
-    19.99
+    18.99
    ],
    [
     "mouse",
     "Satechi C1 Muis Kabelgebonden Optisch Antraciet 3 Toetsen 3200 dpi RGB-verlichting",
-    28.99
+    31.99
    ],
    [
     "mouse",
@@ -27220,7 +27065,7 @@
    [
     "mouse",
     "SpeedLink Axon Silent Ergonomische muis USB Optisch Zwart 5 Toetsen 2400 dpi Ergonomisch",
-    16.99
+    14.99
    ],
    [
     "mouse",
@@ -27330,7 +27175,7 @@
    [
     "mouse",
     "Trust FYDA Ergonomische muis Kabelgebonden Optisch Zwart 6 Toetsen 5000 dpi Ergonomisch",
-    13.99
+    16.99
    ],
    [
     "mouse",
@@ -27380,7 +27225,7 @@
    [
     "mouse",
     "Trust Niven Muis Bluetooth, Draadloos Optisch Zwart 7 Toetsen 3200 dpi Easy Switch 3 appar",
-    20.99
+    18.99
    ],
    [
     "mouse",
@@ -27415,7 +27260,7 @@
    [
     "mouse",
     "Trust Seron Muis Draadloos Optisch Blauw 7 Toetsen 3200 dpi",
-    23.99
+    25.99
    ],
    [
     "mouse",
@@ -27480,7 +27325,7 @@
    [
     "mouse",
     "Trust Zevo Muis Draadloos Optisch Zwart 4 Toetsen 4000 dpi Oplaadbaar",
-    24.99
+    23.99
    ],
    [
     "mouse",
@@ -27565,7 +27410,7 @@
    [
     "psu",
     "AZZA AZZA Netzteil 750W ARGB 120mm Schwarz (8 PC-netvoeding 750 W ATX 80 Plus Gold",
-    83.99
+    87.99
    ],
    [
     "psu",
@@ -27650,7 +27495,7 @@
    [
     "psu",
     "Asus ROG Loki SFX-L 1000W Platinum PC-netvoeding 1000 W SFX 80 Plus Platinum",
-    339.0
+    345.0
    ],
    [
     "psu",
@@ -28005,7 +27850,7 @@
    [
     "psu",
     "Enermax ERV850G-AHG-NAC PC-netvoeding 850 W ATX 80 Plus Gold",
-    97.99
+    93.99
    ],
    [
     "psu",
@@ -28015,7 +27860,7 @@
    [
     "psu",
     "Enermax Enermax Power Supply 1000W Revolution3 8 PC-netvoeding 1000 W 80 Plus Platinum",
-    159.99
+    164.99
    ],
    [
     "psu",
@@ -28045,7 +27890,7 @@
    [
     "psu",
     "FSP Fortron PPA5506103 PC-netvoeding 550 W ATX 80 Plus Bronze",
-    91.99
+    71.99
    ],
    [
     "psu",
@@ -28055,7 +27900,7 @@
    [
     "psu",
     "FSP Fortron VITA 650 GM PC-netvoeding 650 W ATX 80 Plus Gold",
-    139.99
+    144.99
    ],
    [
     "psu",
@@ -28194,6 +28039,11 @@
    ],
    [
     "psu",
+    "Inter-Tech Coba CES-350B PC-netvoeding 350 W ATX 80 Plus Bronze",
+    42.99
+   ],
+   [
+    "psu",
     "Inter-Tech FA-250 Netvoedingsmodule 250 W",
     48.99
    ],
@@ -28215,7 +28065,7 @@
    [
     "psu",
     "Inter-Tech HIPOWER SP-750 PC-netvoeding 750 W ATX",
-    69.99
+    67.99
    ],
    [
     "psu",
@@ -28395,7 +28245,7 @@
    [
     "psu",
     "Lian Li SX Series 80 PLUS Platinum PC-netvoeding 1000 W ATX 80 Plus Platinum",
-    179.99
+    169.99
    ],
    [
     "psu",
@@ -28434,8 +28284,13 @@
    ],
    [
     "psu",
+    "MSI MAG A1250GL PC-netvoeding 1250 W ATX 80 Plus Gold",
+    259.0
+   ],
+   [
+    "psu",
     "MSI MAG A550BNL PC-netvoeding 550 W ATX 80 Plus Bronze",
-    93.99
+    89.99
    ],
    [
     "psu",
@@ -28465,7 +28320,7 @@
    [
     "psu",
     "Phanteks AMP GH PC-netvoeding 850 W ATX 80 Plus Gold",
-    129.99
+    124.99
    ],
    [
     "psu",
@@ -28610,7 +28465,7 @@
    [
     "psu",
     "Thermaltake Smart BM3 PC-netvoeding 750 W ATX 80 Plus Bronze",
-    61.99
+    59.99
    ],
    [
     "psu",
@@ -28760,7 +28615,7 @@
    [
     "ram",
     "G.Skill 8GB DDR3-1600MHz Werkgeheugenmodule voor PC DDR3 8 GB 1 x 8 GB Non-ECC 1600 MHz 24",
-    57.99
+    61.99
    ],
    [
     "ram",
@@ -28899,11 +28754,6 @@
    ],
    [
     "ssd",
-    "Intenso Top Performance 128 GB SATA M.2 SSD 2280 harde schijf M.2 SATA 6 Gb/s Retail 38324",
-    27.99
-   ],
-   [
-    "ssd",
     "Intenso Top Performance 128 GB SSD harde schijf (2.5 inch) SATA 6 Gb/s Retail 3812430",
     27.99
    ],
@@ -28921,6 +28771,11 @@
     "ssd",
     "Intenso Top Performance 512 GB SSD harde schijf (2.5 inch) SATA 6 Gb/s Retail 3812450",
     93.99
+   ],
+   [
+    "ssd",
+    "Intenso Top Performance SATA M.2 SSD 2280 harde schijf 128 GB M.2 SATA 6 Gb/s",
+    27.99
    ],
    [
     "ssd",
@@ -28950,7 +28805,7 @@
    [
     "ssd",
     "Kingston SSDNow A400 240 GB SSD harde schijf (2.5 inch) SATA 6 Gb/s Retail SA400S37/240G",
-    83.99
+    81.99
    ],
    [
     "ssd",
@@ -28985,32 +28840,32 @@
    [
     "ssd",
     "Schneider Electric 128 GB M.2 SSD harde schijf M.2 HMIYP6M2128",
-    379.0
+    335.0
    ],
    [
     "ssd",
     "Schneider Electric 128 GB M.2 SSD harde schijf M.2 HMIYP6M2128L",
-    255.0
+    229.99
    ],
    [
     "ssd",
     "Schneider Electric 128 GB SSD harde schijf M.2 PFXYP6M2128",
-    449.0
+    399.0
    ],
    [
     "ssd",
     "Schneider Electric 128 GB SSD harde schijf M.2 PFXYP6M2128L",
-    299.0
+    265.0
    ],
    [
     "ssd",
     "Schneider Electric 128 GB SSD harde schijf SATA III HMIYP6SSD128",
-    455.0
+    409.0
    ],
    [
     "ssd",
     "Schneider Electric 128 GB SSD harde schijf SATA III PFXYP6SSD128",
-    529.0
+    475.0
    ],
    [
     "ssd",
@@ -29020,47 +28875,47 @@
    [
     "ssd",
     "Schneider Electric 256 GB M.2 SSD harde schijf M.2 HMIYP6M2256",
-    709.0
+    635.0
    ],
    [
     "ssd",
     "Schneider Electric 256 GB SSD harde schijf M.2 PFXYP6M2256",
-    839.0
+    745.0
    ],
    [
     "ssd",
     "Schneider Electric 256 GB SSD harde schijf SATA III HMIYP6SSD256",
-    785.0
+    699.0
    ],
    [
     "ssd",
     "Schneider Electric 256 GB SSD harde schijf SATA III PFXYP6SSD256",
-    909.0
+    809.0
    ],
    [
     "ssd",
     "Schneider Electric 512 GB M.2 SSD harde schijf M.2 HMIYP6M2512",
-    1385.0
+    1225.0
    ],
    [
     "ssd",
     "Schneider Electric 512 GB SSD harde schijf M.2 PFXYP6M2512",
-    1619.0
+    1439.0
    ],
    [
     "ssd",
     "Schneider Electric 512 GB SSD harde schijf SATA III HMIYP6SSD512",
-    1459.0
+    1295.0
    ],
    [
     "ssd",
     "Schneider Electric 512 GB SSD harde schijf SATA III PFXYP6SSD512",
-    1715.0
+    1529.0
    ],
    [
     "ssd",
     "Schneider Electric SSD harde schijf HMIYM2064M1",
-    275.0
+    269.0
    ],
    [
     "ssd",
@@ -29099,13 +28954,13 @@
    ],
    [
     "ssd",
-    "Transcend 110S TS1TMTE110S NVMe/PCIe M.2 SSD 2280 harde schijf 1 TB M.2 NVMe PCIe 3.0 x4",
-    535.0
+    "Transcend 110S 256 GB NVMe/PCIe M.2 SSD 2280 harde schijf M.2 NVMe PCIe 3.0 x4 Retail TS25",
+    129.99
    ],
    [
     "ssd",
-    "Transcend 110S TS256GMTE110S NVMe/PCIe M.2 SSD 2280 harde schijf 256 GB M.2 NVMe PCIe 3.0 ",
-    129.99
+    "Transcend 110S TS1TMTE110S NVMe/PCIe M.2 SSD 2280 harde schijf 1 TB M.2 NVMe PCIe 3.0 x4",
+    535.0
    ],
    [
     "ssd",
@@ -29115,7 +28970,7 @@
    [
     "ssd",
     "Transcend 115S 2 TB NVMe/PCIe M.2 SSD 2280 harde schijf PCIe NVMe 3.0 x4 TS2TMTE115S",
-    755.0
+    585.0
    ],
    [
     "ssd",
@@ -29205,12 +29060,7 @@
    [
     "ssd",
     "Transcend 420S 480 GB SATA M.2 SSD 2242 harde schijf M.2 SATA 6 Gb/s Retail TS480GMTS420S",
-    169.99
-   ],
-   [
-    "ssd",
-    "Transcend 430S 128 GB SATA M.2 SSD 2242 harde schijf M.2 SATA 6 Gb/s Retail TS128GMTS430S",
-    83.99
+    179.99
    ],
    [
     "ssd",
@@ -29239,16 +29089,6 @@
    ],
    [
     "ssd",
-    "Transcend 820S 120 GB SATA M.2 SSD 2280 harde schijf M.2 SATA 6 Gb/s Retail TS120GMTS820S",
-    73.99
-   ],
-   [
-    "ssd",
-    "Transcend 820S 240 GB SATA M.2 SSD 2280 harde schijf M.2 SATA 6 Gb/s Retail TS240GMTS820S",
-    97.99
-   ],
-   [
-    "ssd",
     "Transcend 830S 128 GB SATA M.2 SSD 2280 harde schijf M.2 SATA 6 Gb/s Retail TS128GMTS830S",
     93.99
    ],
@@ -29271,6 +29111,11 @@
     "ssd",
     "Transcend HSD372M 64 GB Half-Slim SSD industriële harde schijf SATA III Industrial TS64GHS",
     385.0
+   ],
+   [
+    "ssd",
+    "Transcend MSA230S 128 GB mSATA SSD harde schijf mSATA Retail TS128GMSA230S",
+    93.99
    ],
    [
     "ssd",
@@ -29325,7 +29170,7 @@
    [
     "ssd",
     "Transcend MTE460T-I 256 GB NVMe/PCIe M.2 SSD 2242 harde schijf PCIe NVMe 3.0 x2 Industrial",
-    435.0
+    389.0
    ],
    [
     "ssd",
@@ -29410,7 +29255,7 @@
    [
     "ssd",
     "Transcend MTE712A 256 GB NVMe/PCIe M.2 SSD 2280 harde schijf PCIe NVMe 4.0 x4 Industrial T",
-    415.0
+    425.0
    ],
    [
     "ssd",
@@ -29480,7 +29325,7 @@
    [
     "ssd",
     "Transcend SSD220Q 500 GB SSD harde schijf (2.5 inch) SATA 6 Gb/s Retail TS500GSSD220Q",
-    149.99
+    134.99
    ],
    [
     "ssd",
@@ -29524,13 +29369,23 @@
    ],
    [
     "ssd",
-    "Transcend TS128GMSA230S mSATA SSD harde schijf 128 GB mSATA",
-    93.99
+    "Transcend TS120GMTS820S SATA M.2 SSD 2280 harde schijf 120 GB 820S M.2 SATA 6 Gb/s",
+    73.99
+   ],
+   [
+    "ssd",
+    "Transcend TS128GMTS430S SATA M.2 SSD 2242 harde schijf 128 GB M.2 SATA 6 Gb/s",
+    83.99
    ],
    [
     "ssd",
     "Transcend TS128GPSD330 128 GB IDE SSD harde schijf (2.5 inch)",
     1159.0
+   ],
+   [
+    "ssd",
+    "Transcend TS240GMTS820S SATA M.2 SSD 2280 harde schijf 240 GB 820S M.2 SATA 6 Gb/s",
+    97.99
    ],
    [
     "ssd",
@@ -29545,7 +29400,7 @@
    [
     "ssd",
     "Transcend TS512GMTS430S SATA M.2 SSD 2242 harde schijf 512 GB M.2 SATA 6 Gb/s",
-    399.0
+    409.0
    ],
    [
     "ssd",
@@ -29565,7 +29420,7 @@
    [
     "ssd",
     "Verbatim VI550 S3 128 GB SSD harde schijf (2.5 inch) SATA 6 Gb/s Retail 49350",
-    34.99
+    37.99
    ],
    [
     "ssd",
@@ -29589,7 +29444,7 @@
    ],
    [
     "ssd",
-    "Western Digital WD Red™ SA500 2 TB SATA M.2 SSD 2280 harde schijf M.2 SATA 6 Gb/s Retail W",
+    "Western Digital WD Red™ SA500 SATA M.2 SSD 2280 harde schijf 2 TB M.2 SATA 6 Gb/s",
     509.0
    ]
   ]
